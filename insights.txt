@@ -1,0 +1,14 @@
+Key Insights (Advanced):
+
+1. Cancer and cardiovascular conditions (Heart Disease, CKD, COPD) dominate total spend with heavy right-tail cost distribution.
+2. A small cohort of members (top 1%) accounts for a disproportionate share of total cost, indicating strong Pareto effect.
+3. Provider-level variance shows certain providers consistently above overall average cost, suggesting contract or care pattern differences.
+4. Regional mix differs: South shows higher cardio-related spend; West shows higher oncology variance.
+5. Readmission proxy flags clusters of repeated encounters within 30 days for chronic conditions.
+6. Monthly trend shows end-of-quarter cost spikes, potentially driven by deferred care or billing cycles.
+
+Business Impact:
+- Target top 1% members for care management programs.
+- Renegotiate or audit high-cost providers.
+- Deploy chronic condition pathways to reduce readmissions.
+- Align forecasting with observed monthly seasonality.

@@ -1,0 +1,20 @@
+Power BI Dashboard (Suggested):
+
+Pages:
+1) Executive Overview
+   - KPI Cards: Total Cost, Claims, Avg Cost/Claim
+   - Line: Monthly Cost Trend
+   - Bar: Cost by Diagnosis
+
+2) Member Analytics
+   - Table: Top Members by Cost
+   - Histogram: Cost Distribution
+   - Slicer: Region, Diagnosis
+
+3) Provider Analytics
+   - Bar: Cost by Provider
+   - Scatter: Avg Cost vs Volume
+
+4) Regional View
+   - Map/Bar: Cost by Region
+   - Stacked Bar: Diagnosis Mix by Region

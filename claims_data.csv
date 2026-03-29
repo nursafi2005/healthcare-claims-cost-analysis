@@ -1,0 +1,2001 @@
+member_id,claim_id,diagnosis,provider,cost,date,region
+1328,5000,Diabetes,Provider_C,1978,2025-01-29,South
+1380,5001,Depression,Provider_A,1342,2025-01-05,Northeast
+1016,5002,Diabetes,Provider_B,2074,2025-03-13,Midwest
+1280,5003,Asthma,Provider_D,1312,2025-01-01,West
+1389,5004,CKD,Provider_D,6185,2025-02-05,West
+1173,5005,Diabetes,Provider_D,3048,2025-02-15,Midwest
+1177,5006,Heart Disease,Provider_A,8400,2025-03-10,Northeast
+1041,5007,Heart Disease,Provider_E,8394,2025-03-15,West
+1099,5008,Cancer,Provider_A,17873,2025-02-07,South
+1052,5009,Hypertension,Provider_D,1690,2025-01-21,West
+1190,5010,Hypertension,Provider_C,1309,2025-03-19,Midwest
+1126,5011,Diabetes,Provider_D,1243,2025-03-23,West
+1353,5012,Heart Disease,Provider_C,7182,2025-01-30,Midwest
+1206,5013,Hypertension,Provider_B,823,2025-01-28,West
+1336,5014,Asthma,Provider_D,1217,2025-02-03,South
+1276,5015,Hypertension,Provider_E,2562,2025-03-16,Northeast
+1205,5016,Hypertension,Provider_B,1843,2025-01-12,Northeast
+1079,5017,Heart Disease,Provider_D,3021,2025-02-19,Midwest
+1196,5018,Heart Disease,Provider_D,6146,2025-03-12,West
+1370,5019,Diabetes,Provider_E,1730,2025-03-24,West
+1175,5020,Diabetes,Provider_D,2759,2025-02-28,South
+1369,5021,Hypertension,Provider_E,1819,2025-03-06,South
+1055,5022,Depression,Provider_C,1033,2025-01-20,South
+1399,5023,Depression,Provider_A,1369,2025-03-04,West
+1010,5024,Diabetes,Provider_C,2950,2025-01-31,West
+1041,5025,Diabetes,Provider_D,2238,2025-03-10,Midwest
+1393,5026,Diabetes,Provider_D,992,2025-02-03,South
+1109,5027,Depression,Provider_B,1105,2025-02-21,West
+1344,5028,Heart Disease,Provider_D,6007,2025-01-16,Northeast
+1011,5029,Heart Disease,Provider_B,6545,2025-01-01,South
+1037,5030,Cancer,Provider_A,16925,2025-01-09,South
+1037,5031,Asthma,Provider_C,567,2025-01-28,Northeast
+1277,5032,Diabetes,Provider_E,2035,2025-02-01,Northeast
+1098,5033,Diabetes,Provider_D,736,2025-02-24,West
+1211,5034,Asthma,Provider_A,676,2025-01-08,Midwest
+1056,5035,Hypertension,Provider_B,2113,2025-01-18,Northeast
+1217,5036,Diabetes,Provider_D,682,2025-01-10,South
+1282,5037,Diabetes,Provider_E,2217,2025-01-12,Midwest
+1386,5038,CKD,Provider_B,2116,2025-03-04,Northeast
+1031,5039,Diabetes,Provider_A,1940,2025-02-03,Northeast
+1233,5040,Hypertension,Provider_E,1955,2025-01-20,Northeast
+1030,5041,Heart Disease,Provider_E,6977,2025-02-10,Midwest
+1030,5042,Diabetes,Provider_D,2037,2025-01-08,South
+1096,5043,Diabetes,Provider_A,1740,2025-02-21,South
+1062,5044,Depression,Provider_E,739,2025-03-16,South
+1215,5045,Heart Disease,Provider_E,4833,2025-02-03,West
+1105,5046,Cancer,Provider_C,8448,2025-02-03,South
+1154,5047,Asthma,Provider_A,1172,2025-02-28,Midwest
+1319,5048,Injury,Provider_A,2344,2025-03-10,Midwest
+1179,5049,Depression,Provider_B,1505,2025-02-06,West
+1081,5050,Asthma,Provider_E,1441,2025-03-20,West
+1271,5051,Diabetes,Provider_E,1689,2025-03-26,West
+1054,5052,Depression,Provider_B,1706,2025-01-15,West
+1080,5053,Hypertension,Provider_E,1168,2025-02-13,South
+1105,5054,Cancer,Provider_C,16807,2025-02-02,Northeast
+1048,5055,Heart Disease,Provider_C,4373,2025-01-01,Midwest
+1171,5056,COPD,Provider_C,3298,2025-02-26,South
+1005,5057,Diabetes,Provider_B,1597,2025-02-17,Midwest
+1299,5058,Heart Disease,Provider_D,4850,2025-01-06,South
+1021,5059,Depression,Provider_B,1999,2025-03-27,South
+1053,5060,Hypertension,Provider_E,1795,2025-03-21,Northeast
+1122,5061,Depression,Provider_B,287,2025-01-04,Northeast
+1092,5062,COPD,Provider_C,5938,2025-03-27,Northeast
+1137,5063,Diabetes,Provider_A,974,2025-01-05,Northeast
+1241,5064,Hypertension,Provider_D,2321,2025-02-09,West
+1115,5065,Diabetes,Provider_B,702,2025-02-12,Northeast
+1143,5066,Depression,Provider_C,597,2025-03-24,West
+1275,5067,Hypertension,Provider_A,1746,2025-02-03,Midwest
+1092,5068,Heart Disease,Provider_C,4865,2025-01-14,Midwest
+1161,5069,Asthma,Provider_E,742,2025-02-19,Midwest
+1296,5070,Diabetes,Provider_A,721,2025-01-01,Northeast
+1352,5071,Cancer,Provider_B,11321,2025-02-25,West
+1036,5072,Depression,Provider_C,1568,2025-03-26,West
+1154,5073,Asthma,Provider_D,509,2025-02-21,West
+1357,5074,Hypertension,Provider_B,1501,2025-02-23,South
+1384,5075,Depression,Provider_E,863,2025-02-21,West
+1281,5076,CKD,Provider_C,3070,2025-01-27,West
+1336,5077,Hypertension,Provider_D,2136,2025-03-28,Northeast
+1110,5078,Asthma,Provider_B,477,2025-02-06,Midwest
+1172,5079,Diabetes,Provider_B,1717,2025-01-29,West
+1102,5080,Diabetes,Provider_A,1014,2025-03-02,South
+1234,5081,Asthma,Provider_E,569,2025-03-31,South
+1197,5082,Asthma,Provider_B,657,2025-03-25,South
+1395,5083,Depression,Provider_D,418,2025-01-23,South
+1357,5084,Asthma,Provider_A,380,2025-01-16,South
+1342,5085,Heart Disease,Provider_E,6728,2025-02-26,West
+1314,5086,CKD,Provider_E,3833,2025-03-12,Northeast
+1244,5087,Asthma,Provider_B,958,2025-03-08,West
+1249,5088,Heart Disease,Provider_C,5751,2025-01-10,Northeast
+1172,5089,Hypertension,Provider_E,1372,2025-01-18,Midwest
+1078,5090,Hypertension,Provider_B,1337,2025-01-09,South
+1239,5091,Asthma,Provider_B,1037,2025-02-19,Northeast
+1395,5092,Heart Disease,Provider_A,7395,2025-03-03,Northeast
+1386,5093,Hypertension,Provider_D,1820,2025-03-04,South
+1113,5094,Hypertension,Provider_D,1333,2025-02-19,Midwest
+1208,5095,COPD,Provider_D,6050,2025-03-21,South
+1274,5096,Diabetes,Provider_D,1597,2025-01-11,Midwest
+1237,5097,Diabetes,Provider_C,1546,2025-02-11,Northeast
+1109,5098,Asthma,Provider_C,907,2025-02-05,Northeast
+1130,5099,CKD,Provider_D,2233,2025-03-11,Midwest
+1027,5100,Injury,Provider_C,4025,2025-03-25,South
+1021,5101,COPD,Provider_B,5759,2025-01-03,South
+1319,5102,Diabetes,Provider_B,2897,2025-03-27,Northeast
+1239,5103,Cancer,Provider_C,16799,2025-03-19,South
+1311,5104,Injury,Provider_A,2341,2025-02-09,South
+1160,5105,Heart Disease,Provider_D,6214,2025-01-26,Northeast
+1039,5106,Heart Disease,Provider_B,6411,2025-03-31,Midwest
+1308,5107,CKD,Provider_E,2184,2025-02-14,Midwest
+1273,5108,Asthma,Provider_C,871,2025-03-06,Midwest
+1216,5109,CKD,Provider_A,4346,2025-02-16,Northeast
+1326,5110,Depression,Provider_D,1417,2025-02-25,South
+1334,5111,Hypertension,Provider_E,2451,2025-03-01,Northeast
+1224,5112,CKD,Provider_E,5849,2025-02-11,West
+1045,5113,Hypertension,Provider_D,892,2025-03-01,South
+1292,5114,Heart Disease,Provider_D,4670,2025-01-04,West
+1250,5115,Diabetes,Provider_C,1819,2025-02-05,West
+1306,5116,Cancer,Provider_C,13202,2025-03-08,Midwest
+1369,5117,Asthma,Provider_E,859,2025-03-30,South
+1244,5118,Heart Disease,Provider_D,6885,2025-01-03,Northeast
+1355,5119,Hypertension,Provider_E,2034,2025-03-02,West
+1284,5120,Heart Disease,Provider_D,5651,2025-02-15,West
+1129,5121,Hypertension,Provider_B,1343,2025-01-16,West
+1381,5122,Heart Disease,Provider_B,5913,2025-01-28,South
+1302,5123,Injury,Provider_E,1558,2025-01-13,West
+1100,5124,Hypertension,Provider_C,2538,2025-02-08,South
+1141,5125,Diabetes,Provider_A,1865,2025-03-31,West
+1065,5126,Heart Disease,Provider_D,4490,2025-01-02,Midwest
+1226,5127,Hypertension,Provider_A,1496,2025-03-03,West
+1059,5128,CKD,Provider_D,2882,2025-01-10,Northeast
+1078,5129,Diabetes,Provider_E,1374,2025-01-11,West
+1128,5130,Diabetes,Provider_D,841,2025-03-08,South
+1153,5131,Depression,Provider_D,1797,2025-03-14,West
+1318,5132,Diabetes,Provider_A,2013,2025-03-22,South
+1081,5133,Hypertension,Provider_E,2655,2025-01-21,Midwest
+1002,5134,Asthma,Provider_E,1142,2025-02-07,Northeast
+1145,5135,Cancer,Provider_D,12503,2025-03-29,Midwest
+1120,5136,Depression,Provider_E,1414,2025-02-24,South
+1077,5137,Depression,Provider_B,1388,2025-01-08,Midwest
+1085,5138,COPD,Provider_E,5801,2025-02-26,West
+1359,5139,Asthma,Provider_C,1222,2025-02-26,Northeast
+1042,5140,Heart Disease,Provider_D,5998,2025-03-19,West
+1346,5141,CKD,Provider_E,5025,2025-03-28,Midwest
+1138,5142,Heart Disease,Provider_B,4062,2025-03-08,Northeast
+1093,5143,Injury,Provider_D,749,2025-01-12,Northeast
+1241,5144,Hypertension,Provider_C,2081,2025-03-27,West
+1211,5145,Cancer,Provider_C,13085,2025-03-12,Northeast
+1019,5146,Asthma,Provider_C,1285,2025-02-11,West
+1264,5147,CKD,Provider_A,5874,2025-02-22,Northeast
+1028,5148,Diabetes,Provider_C,1617,2025-03-22,Northeast
+1137,5149,Heart Disease,Provider_C,6173,2025-03-31,Northeast
+1249,5150,Diabetes,Provider_E,1762,2025-01-21,South
+1209,5151,Diabetes,Provider_A,1892,2025-01-16,Northeast
+1332,5152,CKD,Provider_D,4156,2025-03-07,West
+1248,5153,Injury,Provider_B,1403,2025-03-12,Northeast
+1075,5154,Hypertension,Provider_E,1625,2025-01-09,South
+1213,5155,Hypertension,Provider_E,2845,2025-01-01,West
+1145,5156,COPD,Provider_E,3196,2025-01-20,Northeast
+1171,5157,Heart Disease,Provider_E,6568,2025-02-28,Northeast
+1165,5158,Depression,Provider_B,1454,2025-01-30,Northeast
+1163,5159,COPD,Provider_D,3529,2025-03-26,Northeast
+1334,5160,Injury,Provider_D,1131,2025-01-17,Midwest
+1052,5161,Depression,Provider_D,1192,2025-03-09,Midwest
+1234,5162,Diabetes,Provider_B,2032,2025-03-25,Northeast
+1136,5163,Hypertension,Provider_D,1755,2025-02-12,Midwest
+1346,5164,Depression,Provider_D,1068,2025-03-22,West
+1278,5165,Diabetes,Provider_A,806,2025-03-22,South
+1351,5166,Depression,Provider_B,1869,2025-02-25,Midwest
+1361,5167,Depression,Provider_D,1108,2025-03-30,South
+1154,5168,Depression,Provider_A,1095,2025-01-08,West
+1075,5169,Hypertension,Provider_D,2360,2025-01-22,South
+1090,5170,Diabetes,Provider_D,2084,2025-03-05,South
+1237,5171,Heart Disease,Provider_D,5565,2025-03-27,West
+1005,5172,Depression,Provider_D,1049,2025-03-28,West
+1177,5173,Injury,Provider_C,2109,2025-03-30,Northeast
+1129,5174,Asthma,Provider_C,986,2025-02-19,South
+1196,5175,Heart Disease,Provider_E,5432,2025-03-31,West
+1152,5176,Diabetes,Provider_D,964,2025-01-02,West
+1382,5177,Injury,Provider_E,1710,2025-02-06,Northeast
+1398,5178,COPD,Provider_E,3407,2025-01-29,West
+1348,5179,COPD,Provider_B,3235,2025-03-22,Midwest
+1331,5180,Diabetes,Provider_D,1589,2025-03-16,Midwest
+1152,5181,Hypertension,Provider_D,2039,2025-01-26,South
+1068,5182,COPD,Provider_C,4401,2025-01-22,West
+1247,5183,Injury,Provider_C,3691,2025-01-15,West
+1240,5184,Injury,Provider_B,1839,2025-03-28,South
+1286,5185,Hypertension,Provider_D,144,2025-02-03,Midwest
+1275,5186,Diabetes,Provider_C,1172,2025-03-16,West
+1191,5187,Diabetes,Provider_B,2381,2025-01-04,Northeast
+1318,5188,Depression,Provider_E,1225,2025-03-20,West
+1238,5189,Depression,Provider_C,1342,2025-01-15,Northeast
+1072,5190,Diabetes,Provider_A,2127,2025-03-05,West
+1276,5191,Diabetes,Provider_D,2092,2025-03-27,West
+1381,5192,Cancer,Provider_E,11915,2025-03-17,Northeast
+1213,5193,Heart Disease,Provider_D,5131,2025-02-05,Northeast
+1017,5194,Cancer,Provider_B,17617,2025-02-26,Northeast
+1051,5195,Injury,Provider_C,1719,2025-01-08,West
+1204,5196,Hypertension,Provider_A,1352,2025-01-12,Northeast
+1306,5197,Injury,Provider_A,1221,2025-02-01,West
+1065,5198,COPD,Provider_B,4722,2025-03-12,Midwest
+1120,5199,Hypertension,Provider_B,2203,2025-02-05,Midwest
+1075,5200,Injury,Provider_E,3437,2025-01-23,West
+1068,5201,Diabetes,Provider_B,2567,2025-01-03,West
+1090,5202,Hypertension,Provider_B,1964,2025-03-09,Northeast
+1230,5203,COPD,Provider_E,4784,2025-02-27,Midwest
+1258,5204,Hypertension,Provider_E,1141,2025-03-26,Midwest
+1016,5205,Diabetes,Provider_D,1710,2025-02-24,Northeast
+1352,5206,Diabetes,Provider_D,1651,2025-01-11,Midwest
+1065,5207,Hypertension,Provider_E,2105,2025-02-18,West
+1306,5208,Heart Disease,Provider_D,6197,2025-01-13,Northeast
+1336,5209,Heart Disease,Provider_E,5287,2025-02-25,South
+1232,5210,Depression,Provider_D,679,2025-02-28,West
+1161,5211,Asthma,Provider_C,1188,2025-01-20,West
+1352,5212,Depression,Provider_A,1350,2025-01-11,Midwest
+1379,5213,Hypertension,Provider_B,1949,2025-03-17,Midwest
+1288,5214,Heart Disease,Provider_A,8502,2025-02-15,Northeast
+1217,5215,Depression,Provider_A,520,2025-03-18,West
+1160,5216,Hypertension,Provider_E,1563,2025-01-20,South
+1056,5217,Hypertension,Provider_E,1443,2025-01-15,West
+1391,5218,Hypertension,Provider_B,2894,2025-03-13,Northeast
+1315,5219,Cancer,Provider_E,11117,2025-03-19,Midwest
+1337,5220,CKD,Provider_C,4203,2025-01-24,Midwest
+1174,5221,Hypertension,Provider_B,2806,2025-03-14,South
+1337,5222,Asthma,Provider_B,894,2025-01-12,Midwest
+1215,5223,Asthma,Provider_B,691,2025-02-09,West
+1370,5224,Hypertension,Provider_E,2362,2025-01-07,Midwest
+1026,5225,Cancer,Provider_C,16168,2025-03-26,Northeast
+1218,5226,Asthma,Provider_D,977,2025-02-04,Northeast
+1177,5227,Asthma,Provider_C,1251,2025-03-09,Northeast
+1342,5228,Hypertension,Provider_B,2181,2025-03-18,Northeast
+1109,5229,COPD,Provider_C,4773,2025-02-11,West
+1062,5230,Diabetes,Provider_D,1116,2025-01-17,South
+1257,5231,Heart Disease,Provider_C,7599,2025-02-20,Midwest
+1380,5232,Diabetes,Provider_A,2308,2025-01-10,Northeast
+1294,5233,Asthma,Provider_D,600,2025-01-15,West
+1208,5234,Diabetes,Provider_C,910,2025-03-21,South
+1186,5235,Diabetes,Provider_A,2027,2025-02-25,South
+1302,5236,Asthma,Provider_A,894,2025-02-09,Northeast
+1399,5237,Diabetes,Provider_E,1375,2025-03-09,Midwest
+1262,5238,Diabetes,Provider_C,1975,2025-03-24,West
+1075,5239,Hypertension,Provider_B,1395,2025-03-25,South
+1039,5240,Diabetes,Provider_D,1840,2025-03-14,Northeast
+1290,5241,Heart Disease,Provider_E,4365,2025-03-22,West
+1162,5242,Diabetes,Provider_A,1074,2025-02-26,Northeast
+1303,5243,Diabetes,Provider_E,1013,2025-02-09,Midwest
+1237,5244,Asthma,Provider_A,1431,2025-02-06,West
+1047,5245,Heart Disease,Provider_E,7389,2025-03-01,Northeast
+1298,5246,Heart Disease,Provider_A,5235,2025-03-15,Northeast
+1244,5247,Asthma,Provider_A,684,2025-01-14,Northeast
+1176,5248,Injury,Provider_A,2212,2025-01-06,South
+1225,5249,Heart Disease,Provider_E,7609,2025-02-16,South
+1191,5250,Depression,Provider_D,1143,2025-02-13,Northeast
+1324,5251,Heart Disease,Provider_A,5556,2025-01-13,West
+1286,5252,Cancer,Provider_C,15974,2025-03-26,West
+1077,5253,Hypertension,Provider_E,1619,2025-02-14,South
+1159,5254,Injury,Provider_D,2113,2025-03-18,South
+1287,5255,Hypertension,Provider_C,1555,2025-03-27,South
+1360,5256,CKD,Provider_E,3814,2025-03-24,Midwest
+1010,5257,Hypertension,Provider_B,1172,2025-02-13,South
+1393,5258,Asthma,Provider_B,1412,2025-01-20,South
+1052,5259,Asthma,Provider_E,1169,2025-03-26,Midwest
+1173,5260,Depression,Provider_E,1029,2025-03-18,South
+1355,5261,COPD,Provider_B,4999,2025-01-06,Northeast
+1211,5262,Hypertension,Provider_B,1582,2025-03-20,Northeast
+1230,5263,Hypertension,Provider_B,2773,2025-03-02,West
+1100,5264,Hypertension,Provider_E,1926,2025-03-01,Northeast
+1258,5265,Heart Disease,Provider_B,3416,2025-03-19,South
+1071,5266,Depression,Provider_A,1024,2025-02-17,Northeast
+1265,5267,Depression,Provider_C,1137,2025-01-21,Midwest
+1140,5268,Asthma,Provider_E,1452,2025-02-25,South
+1231,5269,Depression,Provider_A,1678,2025-01-07,Northeast
+1203,5270,Asthma,Provider_B,849,2025-01-11,Northeast
+1051,5271,CKD,Provider_C,4703,2025-01-18,South
+1020,5272,Hypertension,Provider_D,1741,2025-03-02,South
+1041,5273,Diabetes,Provider_B,1819,2025-03-12,South
+1373,5274,Heart Disease,Provider_D,6059,2025-02-06,Midwest
+1123,5275,Asthma,Provider_E,1052,2025-01-09,Northeast
+1057,5276,CKD,Provider_D,3611,2025-03-22,Midwest
+1074,5277,Hypertension,Provider_A,1756,2025-01-31,West
+1293,5278,Asthma,Provider_A,1260,2025-01-09,West
+1260,5279,Heart Disease,Provider_D,5457,2025-01-06,Northeast
+1326,5280,Hypertension,Provider_C,1660,2025-01-03,West
+1124,5281,COPD,Provider_A,4851,2025-01-18,West
+1023,5282,Hypertension,Provider_C,897,2025-03-29,South
+1324,5283,Diabetes,Provider_B,2003,2025-02-28,Midwest
+1019,5284,Hypertension,Provider_A,1592,2025-01-06,South
+1204,5285,Injury,Provider_E,2831,2025-02-02,Northeast
+1019,5286,COPD,Provider_B,4743,2025-02-15,West
+1336,5287,Hypertension,Provider_A,1656,2025-02-25,West
+1205,5288,COPD,Provider_D,3092,2025-01-24,West
+1266,5289,Hypertension,Provider_A,1816,2025-01-11,Northeast
+1221,5290,Heart Disease,Provider_B,7068,2025-02-11,West
+1152,5291,Hypertension,Provider_E,2121,2025-01-22,Northeast
+1354,5292,Asthma,Provider_D,659,2025-02-15,Midwest
+1328,5293,Injury,Provider_A,1635,2025-03-27,Midwest
+1327,5294,Asthma,Provider_E,1155,2025-01-04,South
+1225,5295,Diabetes,Provider_A,2441,2025-03-24,South
+1188,5296,Hypertension,Provider_E,2174,2025-03-19,Midwest
+1190,5297,Hypertension,Provider_A,2338,2025-03-09,South
+1188,5298,Hypertension,Provider_C,2179,2025-01-15,South
+1266,5299,Hypertension,Provider_E,1862,2025-02-03,Midwest
+1397,5300,Hypertension,Provider_D,1503,2025-03-20,South
+1252,5301,Diabetes,Provider_B,3103,2025-02-27,Midwest
+1089,5302,Depression,Provider_D,2350,2025-03-29,Midwest
+1342,5303,Hypertension,Provider_A,1443,2025-02-08,West
+1081,5304,Cancer,Provider_B,13402,2025-03-07,West
+1072,5305,Hypertension,Provider_D,3517,2025-02-16,Midwest
+1284,5306,Heart Disease,Provider_D,6413,2025-03-20,South
+1204,5307,Injury,Provider_D,2003,2025-02-22,Northeast
+1295,5308,Diabetes,Provider_C,1092,2025-02-27,Midwest
+1066,5309,Depression,Provider_E,1302,2025-01-17,South
+1222,5310,Asthma,Provider_A,1002,2025-03-08,Midwest
+1166,5311,Depression,Provider_B,1396,2025-03-08,West
+1146,5312,CKD,Provider_C,5425,2025-03-23,South
+1321,5313,Hypertension,Provider_E,1669,2025-03-06,Midwest
+1329,5314,Diabetes,Provider_E,1280,2025-01-22,South
+1310,5315,Hypertension,Provider_E,995,2025-01-04,Midwest
+1042,5316,Diabetes,Provider_E,1990,2025-03-25,West
+1317,5317,Heart Disease,Provider_D,7895,2025-03-24,West
+1155,5318,Asthma,Provider_D,994,2025-02-28,West
+1226,5319,Asthma,Provider_D,946,2025-02-13,South
+1311,5320,Diabetes,Provider_C,2193,2025-02-21,West
+1288,5321,Diabetes,Provider_B,2222,2025-01-16,Northeast
+1137,5322,Asthma,Provider_B,826,2025-01-07,Midwest
+1316,5323,Asthma,Provider_B,1186,2025-03-15,West
+1370,5324,Hypertension,Provider_B,593,2025-03-07,Northeast
+1255,5325,Diabetes,Provider_D,2055,2025-01-31,Northeast
+1111,5326,Heart Disease,Provider_A,2898,2025-02-06,Midwest
+1335,5327,Cancer,Provider_C,12199,2025-01-14,Midwest
+1221,5328,Diabetes,Provider_C,1395,2025-02-21,West
+1292,5329,Heart Disease,Provider_C,7132,2025-01-10,West
+1198,5330,Asthma,Provider_E,836,2025-03-21,West
+1050,5331,Hypertension,Provider_C,1526,2025-01-19,West
+1102,5332,Heart Disease,Provider_D,8301,2025-01-06,Midwest
+1243,5333,Asthma,Provider_B,1014,2025-02-11,South
+1314,5334,Hypertension,Provider_D,1218,2025-03-17,West
+1273,5335,Asthma,Provider_E,1382,2025-03-02,West
+1009,5336,Hypertension,Provider_A,1344,2025-03-16,Northeast
+1353,5337,Heart Disease,Provider_E,9001,2025-02-03,Northeast
+1336,5338,COPD,Provider_E,3864,2025-01-07,South
+1323,5339,COPD,Provider_D,4132,2025-03-29,South
+1125,5340,Diabetes,Provider_A,1217,2025-01-03,South
+1212,5341,Cancer,Provider_D,13131,2025-01-08,Northeast
+1362,5342,Diabetes,Provider_B,1221,2025-03-26,West
+1089,5343,Asthma,Provider_E,939,2025-03-11,West
+1182,5344,Cancer,Provider_C,14339,2025-01-25,Northeast
+1153,5345,Hypertension,Provider_C,1671,2025-01-27,West
+1354,5346,Cancer,Provider_C,5495,2025-02-14,Northeast
+1370,5347,Hypertension,Provider_A,1280,2025-02-20,Northeast
+1177,5348,Injury,Provider_B,1903,2025-01-06,West
+1178,5349,Depression,Provider_C,1815,2025-01-28,Northeast
+1104,5350,CKD,Provider_C,6025,2025-01-18,West
+1123,5351,Hypertension,Provider_E,2424,2025-03-23,South
+1120,5352,Diabetes,Provider_D,2631,2025-03-02,West
+1003,5353,Injury,Provider_B,3010,2025-03-25,Northeast
+1244,5354,Asthma,Provider_B,876,2025-02-11,West
+1394,5355,Diabetes,Provider_E,2004,2025-03-10,South
+1379,5356,COPD,Provider_A,5051,2025-02-23,South
+1019,5357,Injury,Provider_D,1864,2025-01-24,Northeast
+1384,5358,Injury,Provider_C,1874,2025-01-02,Midwest
+1172,5359,Hypertension,Provider_E,2577,2025-01-18,Northeast
+1259,5360,Asthma,Provider_B,1073,2025-02-12,Midwest
+1132,5361,Cancer,Provider_A,14834,2025-02-07,West
+1291,5362,Cancer,Provider_B,15957,2025-03-20,South
+1219,5363,Asthma,Provider_A,397,2025-03-27,Northeast
+1049,5364,Diabetes,Provider_B,1864,2025-02-11,Northeast
+1197,5365,Hypertension,Provider_C,1772,2025-02-08,West
+1299,5366,COPD,Provider_A,3940,2025-03-25,West
+1342,5367,Diabetes,Provider_C,2140,2025-02-21,South
+1352,5368,Asthma,Provider_C,1116,2025-03-23,Midwest
+1315,5369,Hypertension,Provider_B,1547,2025-01-20,Northeast
+1233,5370,COPD,Provider_E,3711,2025-02-23,West
+1388,5371,Heart Disease,Provider_B,2836,2025-03-29,South
+1387,5372,Heart Disease,Provider_A,5826,2025-03-09,Northeast
+1289,5373,Diabetes,Provider_E,1568,2025-03-15,South
+1275,5374,Diabetes,Provider_C,1395,2025-01-15,Northeast
+1251,5375,Diabetes,Provider_E,936,2025-01-08,Northeast
+1233,5376,Diabetes,Provider_D,2424,2025-03-14,Northeast
+1158,5377,COPD,Provider_D,4974,2025-01-01,West
+1382,5378,Diabetes,Provider_A,1678,2025-02-24,Midwest
+1031,5379,Depression,Provider_A,1320,2025-01-05,Northeast
+1147,5380,Asthma,Provider_B,1194,2025-02-17,Northeast
+1194,5381,Hypertension,Provider_E,1773,2025-03-25,South
+1179,5382,Diabetes,Provider_E,2959,2025-03-09,Northeast
+1002,5383,COPD,Provider_C,6889,2025-03-28,Northeast
+1369,5384,Heart Disease,Provider_E,6021,2025-01-30,Northeast
+1142,5385,Diabetes,Provider_A,2353,2025-03-26,Midwest
+1215,5386,Heart Disease,Provider_A,7836,2025-01-27,South
+1229,5387,Heart Disease,Provider_A,6826,2025-01-06,South
+1206,5388,Asthma,Provider_E,1506,2025-01-08,South
+1120,5389,CKD,Provider_E,7435,2025-03-15,West
+1307,5390,COPD,Provider_C,6992,2025-02-08,South
+1267,5391,Hypertension,Provider_C,573,2025-01-08,West
+1286,5392,Depression,Provider_B,129,2025-03-13,Northeast
+1330,5393,Cancer,Provider_E,12221,2025-03-31,West
+1214,5394,Asthma,Provider_C,909,2025-01-24,Northeast
+1116,5395,Hypertension,Provider_B,1120,2025-01-08,Northeast
+1288,5396,Asthma,Provider_D,909,2025-02-19,South
+1332,5397,Diabetes,Provider_D,2204,2025-01-12,West
+1275,5398,COPD,Provider_B,3327,2025-02-04,Midwest
+1021,5399,Depression,Provider_B,1580,2025-03-03,South
+1107,5400,Depression,Provider_C,1261,2025-01-02,West
+1380,5401,Diabetes,Provider_D,2178,2025-03-31,South
+1310,5402,Cancer,Provider_D,10935,2025-03-12,South
+1239,5403,Heart Disease,Provider_C,7101,2025-02-03,West
+1185,5404,Asthma,Provider_D,1056,2025-01-13,Northeast
+1390,5405,CKD,Provider_B,2683,2025-02-10,West
+1212,5406,Diabetes,Provider_B,1705,2025-01-03,South
+1297,5407,COPD,Provider_C,7297,2025-01-26,South
+1169,5408,Hypertension,Provider_E,433,2025-03-05,South
+1173,5409,Hypertension,Provider_D,1350,2025-02-28,Northeast
+1087,5410,COPD,Provider_C,4242,2025-01-18,South
+1278,5411,Injury,Provider_A,1289,2025-01-10,Midwest
+1343,5412,Diabetes,Provider_A,2039,2025-01-18,Northeast
+1363,5413,Diabetes,Provider_B,1436,2025-02-17,Northeast
+1031,5414,Heart Disease,Provider_E,5827,2025-03-26,Northeast
+1283,5415,Asthma,Provider_A,902,2025-03-10,West
+1147,5416,Diabetes,Provider_D,2436,2025-01-14,South
+1124,5417,Diabetes,Provider_E,1439,2025-02-15,West
+1137,5418,COPD,Provider_A,3633,2025-02-21,West
+1357,5419,Hypertension,Provider_A,1914,2025-01-12,Midwest
+1208,5420,Hypertension,Provider_E,1189,2025-01-08,Northeast
+1043,5421,Asthma,Provider_D,546,2025-03-14,West
+1049,5422,Depression,Provider_A,1699,2025-01-28,South
+1291,5423,Asthma,Provider_A,632,2025-03-29,Midwest
+1144,5424,Depression,Provider_E,1513,2025-01-23,Midwest
+1107,5425,Heart Disease,Provider_D,5435,2025-02-08,Midwest
+1084,5426,Heart Disease,Provider_E,7072,2025-03-28,Northeast
+1387,5427,COPD,Provider_A,3847,2025-01-07,West
+1051,5428,Asthma,Provider_A,988,2025-03-19,West
+1204,5429,Injury,Provider_C,222,2025-03-23,Midwest
+1140,5430,COPD,Provider_D,2737,2025-01-30,Northeast
+1222,5431,Diabetes,Provider_E,2923,2025-01-11,Northeast
+1396,5432,Heart Disease,Provider_B,5834,2025-01-11,Midwest
+1325,5433,Diabetes,Provider_D,2382,2025-02-16,West
+1055,5434,Diabetes,Provider_C,1819,2025-02-16,Northeast
+1045,5435,Diabetes,Provider_D,1522,2025-01-14,Northeast
+1014,5436,Diabetes,Provider_E,1366,2025-03-18,Midwest
+1198,5437,Diabetes,Provider_D,1492,2025-01-11,Northeast
+1372,5438,Depression,Provider_B,1039,2025-03-29,South
+1155,5439,Hypertension,Provider_B,2023,2025-01-22,Midwest
+1223,5440,Hypertension,Provider_C,873,2025-01-10,Northeast
+1370,5441,Heart Disease,Provider_E,8760,2025-02-28,South
+1055,5442,Diabetes,Provider_A,2119,2025-02-12,Northeast
+1169,5443,Asthma,Provider_D,653,2025-02-08,South
+1165,5444,Heart Disease,Provider_B,6663,2025-02-10,Northeast
+1164,5445,Hypertension,Provider_D,2343,2025-02-11,South
+1193,5446,Hypertension,Provider_D,2164,2025-01-15,West
+1280,5447,Diabetes,Provider_E,1634,2025-03-01,Midwest
+1363,5448,Diabetes,Provider_C,1647,2025-02-22,Midwest
+1156,5449,Hypertension,Provider_B,1509,2025-02-18,Northeast
+1038,5450,Asthma,Provider_E,610,2025-03-16,Northeast
+1355,5451,Asthma,Provider_A,1108,2025-03-31,West
+1275,5452,Heart Disease,Provider_A,5229,2025-02-01,Midwest
+1332,5453,Heart Disease,Provider_E,4825,2025-02-12,Northeast
+1221,5454,Diabetes,Provider_A,1075,2025-01-29,West
+1298,5455,Cancer,Provider_B,11756,2025-02-17,Northeast
+1201,5456,Asthma,Provider_E,1244,2025-02-14,South
+1152,5457,Asthma,Provider_A,895,2025-01-19,Midwest
+1179,5458,Hypertension,Provider_D,1121,2025-03-08,South
+1225,5459,COPD,Provider_D,4646,2025-01-09,West
+1154,5460,Diabetes,Provider_A,1260,2025-02-13,Midwest
+1085,5461,Depression,Provider_B,717,2025-03-12,South
+1082,5462,Hypertension,Provider_D,2050,2025-01-30,Northeast
+1096,5463,Heart Disease,Provider_D,3979,2025-01-04,Northeast
+1378,5464,Heart Disease,Provider_B,5871,2025-03-17,Northeast
+1110,5465,Diabetes,Provider_A,1824,2025-03-10,Midwest
+1096,5466,Hypertension,Provider_B,1707,2025-01-15,Northeast
+1271,5467,Injury,Provider_C,3789,2025-03-20,Northeast
+1201,5468,Heart Disease,Provider_C,3964,2025-02-28,West
+1362,5469,CKD,Provider_E,3020,2025-03-28,Midwest
+1069,5470,Hypertension,Provider_B,2176,2025-01-15,West
+1262,5471,Hypertension,Provider_E,2642,2025-03-15,South
+1197,5472,Asthma,Provider_D,1023,2025-03-13,South
+1096,5473,Hypertension,Provider_D,2229,2025-02-15,Midwest
+1005,5474,Asthma,Provider_B,549,2025-03-13,Northeast
+1351,5475,Asthma,Provider_D,888,2025-01-22,Northeast
+1043,5476,Heart Disease,Provider_B,5710,2025-01-05,West
+1087,5477,COPD,Provider_E,5972,2025-03-12,Northeast
+1262,5478,Diabetes,Provider_A,2054,2025-03-11,West
+1388,5479,Diabetes,Provider_D,1286,2025-02-24,South
+1053,5480,COPD,Provider_B,3443,2025-01-05,West
+1045,5481,Asthma,Provider_A,986,2025-01-27,South
+1378,5482,Heart Disease,Provider_C,4040,2025-01-22,Northeast
+1106,5483,CKD,Provider_E,3097,2025-03-10,West
+1144,5484,Heart Disease,Provider_B,5710,2025-02-07,West
+1264,5485,Injury,Provider_A,2811,2025-02-22,South
+1031,5486,Injury,Provider_B,2627,2025-02-01,South
+1127,5487,COPD,Provider_D,5341,2025-01-19,Northeast
+1296,5488,Heart Disease,Provider_D,8373,2025-02-27,Northeast
+1394,5489,Diabetes,Provider_E,2287,2025-03-30,West
+1189,5490,Asthma,Provider_D,1417,2025-03-16,West
+1376,5491,Diabetes,Provider_D,1816,2025-01-09,West
+1274,5492,Hypertension,Provider_D,1669,2025-03-05,South
+1173,5493,Heart Disease,Provider_B,8796,2025-02-13,Northeast
+1350,5494,COPD,Provider_A,4781,2025-03-22,Midwest
+1064,5495,Depression,Provider_B,766,2025-02-28,Northeast
+1001,5496,Injury,Provider_D,3593,2025-03-30,South
+1155,5497,Diabetes,Provider_C,1131,2025-03-25,Midwest
+1185,5498,Hypertension,Provider_C,1392,2025-01-07,South
+1359,5499,COPD,Provider_D,5121,2025-01-13,Midwest
+1001,5500,Diabetes,Provider_A,1934,2025-03-17,South
+1005,5501,Diabetes,Provider_C,2695,2025-02-24,Midwest
+1356,5502,Diabetes,Provider_A,2719,2025-02-19,South
+1053,5503,Hypertension,Provider_C,2378,2025-02-18,South
+1397,5504,CKD,Provider_B,4346,2025-01-09,South
+1333,5505,Diabetes,Provider_C,1785,2025-03-22,South
+1384,5506,Diabetes,Provider_D,2036,2025-01-28,Northeast
+1386,5507,Diabetes,Provider_D,1943,2025-02-24,West
+1162,5508,COPD,Provider_B,5815,2025-03-24,West
+1308,5509,COPD,Provider_C,5269,2025-03-26,Midwest
+1155,5510,Diabetes,Provider_E,1743,2025-02-20,South
+1123,5511,Asthma,Provider_A,996,2025-03-05,South
+1327,5512,Heart Disease,Provider_E,6730,2025-02-16,Midwest
+1292,5513,Asthma,Provider_E,835,2025-03-02,South
+1395,5514,Diabetes,Provider_E,1786,2025-01-02,Midwest
+1031,5515,Depression,Provider_D,1313,2025-03-22,West
+1365,5516,Asthma,Provider_D,549,2025-03-31,Northeast
+1276,5517,Heart Disease,Provider_C,7236,2025-02-09,Midwest
+1041,5518,Asthma,Provider_B,715,2025-03-10,South
+1391,5519,CKD,Provider_A,5912,2025-03-31,West
+1224,5520,COPD,Provider_B,5597,2025-02-01,Midwest
+1233,5521,Heart Disease,Provider_A,6825,2025-03-27,West
+1380,5522,Heart Disease,Provider_B,5390,2025-01-02,Midwest
+1084,5523,Asthma,Provider_C,449,2025-01-22,West
+1191,5524,Diabetes,Provider_C,1476,2025-01-04,Midwest
+1269,5525,Diabetes,Provider_E,2346,2025-03-05,Midwest
+1234,5526,Asthma,Provider_A,987,2025-03-14,Northeast
+1396,5527,Diabetes,Provider_E,2104,2025-01-30,Midwest
+1380,5528,Asthma,Provider_A,1173,2025-02-01,Midwest
+1077,5529,Diabetes,Provider_A,1962,2025-01-29,Northeast
+1165,5530,Hypertension,Provider_C,1527,2025-01-10,West
+1345,5531,Depression,Provider_B,1112,2025-03-08,South
+1024,5532,Injury,Provider_A,2301,2025-02-06,Northeast
+1045,5533,Heart Disease,Provider_A,4720,2025-01-26,West
+1150,5534,Heart Disease,Provider_C,3287,2025-03-01,South
+1396,5535,COPD,Provider_E,6861,2025-01-20,South
+1004,5536,Depression,Provider_A,764,2025-03-11,South
+1005,5537,Injury,Provider_A,3458,2025-02-09,Northeast
+1054,5538,Diabetes,Provider_B,3361,2025-03-04,Northeast
+1073,5539,Cancer,Provider_A,10057,2025-01-30,Midwest
+1267,5540,Asthma,Provider_C,588,2025-01-11,Northeast
+1327,5541,CKD,Provider_A,3807,2025-02-25,Midwest
+1340,5542,Injury,Provider_B,3281,2025-02-03,West
+1202,5543,Cancer,Provider_C,6484,2025-02-27,West
+1140,5544,Hypertension,Provider_B,2019,2025-03-16,South
+1231,5545,Asthma,Provider_D,989,2025-03-10,Midwest
+1184,5546,Injury,Provider_B,676,2025-02-09,Northeast
+1047,5547,Diabetes,Provider_C,2067,2025-01-28,Midwest
+1168,5548,Diabetes,Provider_B,900,2025-02-20,West
+1134,5549,CKD,Provider_B,4347,2025-02-21,Midwest
+1232,5550,Heart Disease,Provider_E,3369,2025-01-13,South
+1072,5551,Diabetes,Provider_A,2055,2025-01-17,South
+1102,5552,CKD,Provider_C,2202,2025-03-16,Midwest
+1039,5553,Diabetes,Provider_A,1109,2025-03-24,South
+1228,5554,CKD,Provider_A,5786,2025-01-16,West
+1087,5555,Depression,Provider_D,1317,2025-03-05,Northeast
+1016,5556,Hypertension,Provider_D,1884,2025-02-15,South
+1144,5557,Asthma,Provider_B,1088,2025-03-20,Midwest
+1318,5558,Heart Disease,Provider_C,7268,2025-02-22,Northeast
+1045,5559,Hypertension,Provider_B,1339,2025-01-26,Northeast
+1330,5560,Depression,Provider_E,1700,2025-03-22,South
+1010,5561,Injury,Provider_C,2162,2025-03-11,Northeast
+1249,5562,Hypertension,Provider_E,1782,2025-02-19,West
+1306,5563,Diabetes,Provider_C,1936,2025-03-02,Midwest
+1272,5564,Hypertension,Provider_E,2509,2025-01-21,South
+1137,5565,Heart Disease,Provider_A,7291,2025-03-15,South
+1199,5566,Hypertension,Provider_B,891,2025-01-31,South
+1358,5567,Hypertension,Provider_E,1203,2025-03-31,Midwest
+1181,5568,Depression,Provider_E,1921,2025-03-14,South
+1253,5569,Heart Disease,Provider_B,5089,2025-01-05,Northeast
+1047,5570,Diabetes,Provider_E,1778,2025-01-03,South
+1315,5571,Diabetes,Provider_B,1796,2025-01-23,West
+1166,5572,Diabetes,Provider_B,2478,2025-01-15,South
+1038,5573,Hypertension,Provider_D,821,2025-02-13,Midwest
+1155,5574,Hypertension,Provider_B,2642,2025-03-23,Northeast
+1090,5575,Cancer,Provider_E,10937,2025-01-29,West
+1341,5576,Heart Disease,Provider_B,5874,2025-02-09,Northeast
+1091,5577,COPD,Provider_E,3502,2025-03-14,Northeast
+1017,5578,Diabetes,Provider_C,508,2025-03-23,South
+1073,5579,Hypertension,Provider_A,1235,2025-02-14,South
+1164,5580,Diabetes,Provider_A,2210,2025-02-27,West
+1355,5581,Diabetes,Provider_C,1829,2025-01-01,Midwest
+1025,5582,Hypertension,Provider_D,1215,2025-02-22,South
+1280,5583,Hypertension,Provider_D,1825,2025-01-21,South
+1232,5584,Diabetes,Provider_A,1181,2025-01-03,West
+1038,5585,Hypertension,Provider_D,3141,2025-01-10,South
+1281,5586,Depression,Provider_A,2042,2025-03-18,West
+1361,5587,Diabetes,Provider_B,1682,2025-01-21,Northeast
+1028,5588,Diabetes,Provider_B,1487,2025-02-22,South
+1374,5589,Heart Disease,Provider_C,3730,2025-01-31,West
+1050,5590,Diabetes,Provider_E,1849,2025-01-20,Northeast
+1045,5591,Hypertension,Provider_E,1817,2025-01-26,Northeast
+1050,5592,Diabetes,Provider_B,1506,2025-01-11,West
+1204,5593,Asthma,Provider_C,924,2025-03-24,Midwest
+1279,5594,Hypertension,Provider_C,1870,2025-02-17,Northeast
+1226,5595,Asthma,Provider_B,983,2025-03-14,West
+1032,5596,Diabetes,Provider_A,1383,2025-03-27,Midwest
+1388,5597,Heart Disease,Provider_E,7557,2025-02-19,Midwest
+1268,5598,Asthma,Provider_E,1151,2025-03-15,Northeast
+1041,5599,Hypertension,Provider_A,1338,2025-01-16,South
+1388,5600,Asthma,Provider_B,1120,2025-01-25,South
+1350,5601,Asthma,Provider_B,1124,2025-02-10,West
+1373,5602,Depression,Provider_A,724,2025-02-19,Midwest
+1142,5603,Asthma,Provider_A,768,2025-01-15,Northeast
+1213,5604,Diabetes,Provider_E,1544,2025-01-14,Midwest
+1147,5605,Depression,Provider_C,1129,2025-02-03,Northeast
+1197,5606,Heart Disease,Provider_E,6715,2025-01-05,Northeast
+1317,5607,Heart Disease,Provider_D,7345,2025-02-20,Midwest
+1170,5608,Cancer,Provider_A,12483,2025-02-04,Northeast
+1156,5609,Hypertension,Provider_D,1726,2025-01-30,Midwest
+1069,5610,Hypertension,Provider_D,1691,2025-02-04,West
+1046,5611,Diabetes,Provider_B,989,2025-03-04,Northeast
+1389,5612,Asthma,Provider_C,928,2025-03-07,Midwest
+1364,5613,Asthma,Provider_B,793,2025-01-23,Midwest
+1099,5614,Depression,Provider_B,1326,2025-02-01,Midwest
+1185,5615,Cancer,Provider_C,12199,2025-03-01,West
+1259,5616,Hypertension,Provider_A,1239,2025-01-31,Midwest
+1091,5617,Injury,Provider_D,2971,2025-02-14,West
+1084,5618,CKD,Provider_C,4877,2025-02-06,Midwest
+1293,5619,COPD,Provider_B,4565,2025-03-24,South
+1116,5620,Cancer,Provider_C,17181,2025-03-07,Northeast
+1393,5621,Cancer,Provider_D,12656,2025-03-24,South
+1089,5622,Heart Disease,Provider_A,3209,2025-02-02,South
+1365,5623,Injury,Provider_C,994,2025-02-18,Northeast
+1179,5624,Asthma,Provider_B,652,2025-02-08,Northeast
+1204,5625,Heart Disease,Provider_A,3490,2025-03-13,West
+1332,5626,Heart Disease,Provider_C,6423,2025-03-29,West
+1142,5627,Heart Disease,Provider_C,6342,2025-03-25,West
+1365,5628,Injury,Provider_C,1610,2025-01-20,South
+1030,5629,CKD,Provider_E,4403,2025-03-26,Northeast
+1164,5630,Cancer,Provider_A,11815,2025-02-07,Northeast
+1199,5631,COPD,Provider_E,5747,2025-02-13,South
+1372,5632,Cancer,Provider_E,10402,2025-03-27,Northeast
+1088,5633,CKD,Provider_E,5287,2025-02-07,South
+1050,5634,Asthma,Provider_C,1253,2025-03-29,South
+1114,5635,Hypertension,Provider_C,1284,2025-02-12,Northeast
+1191,5636,Hypertension,Provider_C,616,2025-01-16,Northeast
+1299,5637,Heart Disease,Provider_E,6553,2025-03-02,Midwest
+1100,5638,Asthma,Provider_D,1455,2025-02-22,West
+1071,5639,Injury,Provider_C,2723,2025-03-14,Northeast
+1235,5640,Diabetes,Provider_B,925,2025-03-04,Midwest
+1161,5641,Heart Disease,Provider_A,9826,2025-02-05,Northeast
+1108,5642,COPD,Provider_B,4958,2025-03-04,South
+1067,5643,Heart Disease,Provider_D,3454,2025-02-24,Northeast
+1245,5644,Hypertension,Provider_A,3004,2025-02-17,South
+1388,5645,CKD,Provider_B,3718,2025-03-28,Midwest
+1003,5646,Heart Disease,Provider_B,6928,2025-03-30,South
+1053,5647,Hypertension,Provider_E,1437,2025-01-22,West
+1034,5648,CKD,Provider_C,4275,2025-02-28,West
+1173,5649,Asthma,Provider_B,499,2025-03-04,West
+1184,5650,COPD,Provider_B,4761,2025-01-03,Northeast
+1068,5651,Diabetes,Provider_A,2758,2025-01-16,South
+1188,5652,Cancer,Provider_A,11865,2025-03-23,Northeast
+1025,5653,Heart Disease,Provider_A,7854,2025-03-25,Midwest
+1011,5654,Diabetes,Provider_A,1248,2025-02-26,Northeast
+1243,5655,Cancer,Provider_B,14581,2025-02-08,Midwest
+1216,5656,Cancer,Provider_E,10716,2025-03-21,West
+1054,5657,Asthma,Provider_E,799,2025-02-06,Midwest
+1059,5658,COPD,Provider_D,4791,2025-03-19,South
+1268,5659,Injury,Provider_C,2794,2025-02-07,Northeast
+1083,5660,Diabetes,Provider_D,2290,2025-03-30,South
+1002,5661,Diabetes,Provider_A,1580,2025-03-15,Midwest
+1343,5662,Asthma,Provider_A,1256,2025-01-13,Midwest
+1234,5663,Injury,Provider_C,1552,2025-03-01,West
+1026,5664,Diabetes,Provider_B,1224,2025-02-07,Midwest
+1219,5665,COPD,Provider_A,5888,2025-01-02,Midwest
+1071,5666,Cancer,Provider_B,17891,2025-02-15,West
+1138,5667,Depression,Provider_A,586,2025-02-13,West
+1094,5668,Diabetes,Provider_D,2270,2025-02-04,Northeast
+1245,5669,COPD,Provider_B,2923,2025-01-17,Midwest
+1357,5670,COPD,Provider_B,5668,2025-02-23,Midwest
+1292,5671,Cancer,Provider_B,10176,2025-02-15,Northeast
+1314,5672,Diabetes,Provider_B,2268,2025-03-04,Northeast
+1024,5673,Diabetes,Provider_C,2202,2025-03-28,Midwest
+1269,5674,COPD,Provider_E,5514,2025-03-27,South
+1353,5675,Cancer,Provider_A,9403,2025-03-26,Northeast
+1373,5676,Hypertension,Provider_C,2207,2025-01-20,Northeast
+1314,5677,Diabetes,Provider_B,1149,2025-03-05,Northeast
+1085,5678,Diabetes,Provider_D,1564,2025-01-31,West
+1260,5679,Hypertension,Provider_D,2223,2025-01-31,Northeast
+1041,5680,Asthma,Provider_E,1102,2025-01-12,Northeast
+1061,5681,Injury,Provider_A,1517,2025-02-21,Midwest
+1212,5682,Diabetes,Provider_E,2200,2025-01-12,Midwest
+1327,5683,Hypertension,Provider_E,311,2025-03-25,South
+1344,5684,Asthma,Provider_C,1135,2025-01-07,West
+1170,5685,Heart Disease,Provider_E,3356,2025-03-26,Northeast
+1187,5686,Cancer,Provider_A,12484,2025-03-26,Midwest
+1325,5687,Injury,Provider_C,2919,2025-03-31,West
+1055,5688,Diabetes,Provider_B,2231,2025-01-18,Northeast
+1210,5689,Diabetes,Provider_E,910,2025-01-25,South
+1062,5690,Depression,Provider_D,1317,2025-02-28,South
+1174,5691,Diabetes,Provider_D,1451,2025-03-23,Midwest
+1345,5692,Heart Disease,Provider_D,4495,2025-03-26,Northeast
+1256,5693,Diabetes,Provider_A,1421,2025-03-16,Northeast
+1248,5694,Depression,Provider_B,1665,2025-01-17,South
+1311,5695,Depression,Provider_E,1554,2025-02-23,Northeast
+1312,5696,Depression,Provider_B,2234,2025-02-20,West
+1232,5697,CKD,Provider_B,3777,2025-03-19,Northeast
+1359,5698,Depression,Provider_E,868,2025-03-31,West
+1378,5699,Depression,Provider_B,1097,2025-01-27,South
+1320,5700,Cancer,Provider_C,13854,2025-03-25,South
+1278,5701,Cancer,Provider_C,11708,2025-02-15,Midwest
+1288,5702,Asthma,Provider_E,892,2025-03-28,Northeast
+1147,5703,Depression,Provider_D,432,2025-03-08,Midwest
+1055,5704,Diabetes,Provider_B,2243,2025-03-27,Midwest
+1083,5705,Injury,Provider_C,2419,2025-01-08,South
+1354,5706,COPD,Provider_B,4718,2025-02-15,Midwest
+1346,5707,COPD,Provider_B,3986,2025-01-31,Northeast
+1262,5708,COPD,Provider_C,2212,2025-02-18,Midwest
+1351,5709,Hypertension,Provider_E,2776,2025-01-02,Midwest
+1381,5710,Hypertension,Provider_E,2595,2025-01-29,Northeast
+1332,5711,Hypertension,Provider_E,1305,2025-01-25,South
+1151,5712,Asthma,Provider_A,885,2025-01-23,South
+1021,5713,Asthma,Provider_E,749,2025-01-17,West
+1083,5714,Heart Disease,Provider_C,2546,2025-02-12,Midwest
+1021,5715,Diabetes,Provider_C,2096,2025-03-22,Midwest
+1316,5716,CKD,Provider_C,4056,2025-03-15,Northeast
+1363,5717,Hypertension,Provider_B,1727,2025-03-08,South
+1035,5718,COPD,Provider_B,3987,2025-03-11,Northeast
+1114,5719,Depression,Provider_C,1159,2025-02-16,West
+1151,5720,Diabetes,Provider_E,2555,2025-03-13,Northeast
+1005,5721,Diabetes,Provider_C,287,2025-01-31,Northeast
+1329,5722,Heart Disease,Provider_E,5457,2025-01-06,South
+1059,5723,Hypertension,Provider_E,1318,2025-01-04,West
+1265,5724,CKD,Provider_C,6968,2025-03-04,Northeast
+1099,5725,Hypertension,Provider_A,2148,2025-01-22,Midwest
+1396,5726,Heart Disease,Provider_A,4759,2025-01-27,Midwest
+1351,5727,Asthma,Provider_A,446,2025-03-10,South
+1360,5728,Depression,Provider_D,1452,2025-03-29,Midwest
+1170,5729,Diabetes,Provider_A,2347,2025-01-23,Midwest
+1129,5730,Heart Disease,Provider_E,4626,2025-02-03,South
+1208,5731,Asthma,Provider_A,1080,2025-03-28,Northeast
+1061,5732,Heart Disease,Provider_E,8794,2025-03-16,Midwest
+1184,5733,Depression,Provider_A,1419,2025-03-29,West
+1155,5734,Heart Disease,Provider_C,4256,2025-02-18,Northeast
+1243,5735,Diabetes,Provider_B,2340,2025-02-20,South
+1280,5736,Hypertension,Provider_B,2979,2025-03-28,West
+1374,5737,Heart Disease,Provider_A,3463,2025-01-16,South
+1022,5738,Diabetes,Provider_E,1558,2025-03-10,Northeast
+1108,5739,COPD,Provider_C,4351,2025-02-22,South
+1331,5740,Depression,Provider_B,1338,2025-01-24,South
+1100,5741,Diabetes,Provider_E,2919,2025-03-12,Midwest
+1237,5742,Heart Disease,Provider_A,6621,2025-03-27,West
+1372,5743,Heart Disease,Provider_C,6280,2025-01-17,West
+1344,5744,Heart Disease,Provider_A,6890,2025-03-21,West
+1249,5745,Asthma,Provider_E,983,2025-03-30,West
+1300,5746,Diabetes,Provider_E,2152,2025-02-10,West
+1161,5747,Hypertension,Provider_B,1706,2025-02-05,Northeast
+1185,5748,Diabetes,Provider_C,824,2025-03-01,Northeast
+1250,5749,Heart Disease,Provider_B,6871,2025-02-05,Midwest
+1072,5750,Depression,Provider_B,1340,2025-03-22,West
+1010,5751,CKD,Provider_A,4719,2025-03-17,Northeast
+1109,5752,Depression,Provider_E,1591,2025-03-11,West
+1335,5753,COPD,Provider_C,3576,2025-01-29,Northeast
+1396,5754,Heart Disease,Provider_C,5346,2025-03-01,South
+1187,5755,Asthma,Provider_B,899,2025-03-07,South
+1072,5756,Asthma,Provider_B,979,2025-03-03,South
+1390,5757,Asthma,Provider_A,867,2025-02-17,West
+1120,5758,Diabetes,Provider_B,1151,2025-02-19,West
+1024,5759,Diabetes,Provider_C,1925,2025-03-08,Midwest
+1325,5760,CKD,Provider_C,3848,2025-02-18,South
+1335,5761,Depression,Provider_A,886,2025-02-18,West
+1115,5762,Asthma,Provider_C,1065,2025-03-04,West
+1004,5763,Asthma,Provider_B,295,2025-01-22,Northeast
+1118,5764,Diabetes,Provider_C,2019,2025-01-20,South
+1368,5765,CKD,Provider_B,5549,2025-02-12,Northeast
+1369,5766,Diabetes,Provider_D,1070,2025-01-27,Northeast
+1211,5767,Diabetes,Provider_A,1332,2025-03-15,South
+1304,5768,Diabetes,Provider_E,2018,2025-03-15,Midwest
+1093,5769,Asthma,Provider_D,1044,2025-03-26,Midwest
+1146,5770,Depression,Provider_B,2003,2025-03-19,Northeast
+1088,5771,Diabetes,Provider_D,1745,2025-03-16,South
+1393,5772,Diabetes,Provider_E,1711,2025-01-22,West
+1233,5773,Heart Disease,Provider_A,4643,2025-02-18,South
+1198,5774,Diabetes,Provider_A,2251,2025-03-08,South
+1215,5775,CKD,Provider_E,3402,2025-01-23,Midwest
+1244,5776,Depression,Provider_E,1000,2025-03-10,Midwest
+1247,5777,Heart Disease,Provider_E,5984,2025-03-28,Midwest
+1333,5778,Asthma,Provider_D,797,2025-01-06,West
+1247,5779,COPD,Provider_D,3297,2025-03-17,West
+1380,5780,Depression,Provider_E,1503,2025-02-24,Midwest
+1120,5781,Depression,Provider_A,1539,2025-03-18,West
+1279,5782,Asthma,Provider_B,767,2025-01-01,Midwest
+1004,5783,Hypertension,Provider_B,1658,2025-02-22,West
+1186,5784,Diabetes,Provider_D,2185,2025-02-03,West
+1188,5785,Heart Disease,Provider_D,4755,2025-02-22,South
+1283,5786,COPD,Provider_D,3214,2025-02-17,South
+1158,5787,Heart Disease,Provider_D,5374,2025-03-26,South
+1061,5788,COPD,Provider_D,4768,2025-01-13,South
+1174,5789,CKD,Provider_E,5683,2025-01-21,Midwest
+1200,5790,Injury,Provider_A,1133,2025-01-19,Midwest
+1046,5791,Diabetes,Provider_B,1943,2025-01-11,West
+1312,5792,Diabetes,Provider_D,1525,2025-03-20,Northeast
+1306,5793,Diabetes,Provider_B,1390,2025-02-26,Northeast
+1006,5794,Diabetes,Provider_E,2593,2025-01-25,West
+1265,5795,Cancer,Provider_E,12850,2025-03-28,South
+1019,5796,Hypertension,Provider_A,2843,2025-01-12,South
+1181,5797,Cancer,Provider_D,11895,2025-03-08,South
+1008,5798,COPD,Provider_A,4014,2025-03-12,Midwest
+1299,5799,Hypertension,Provider_C,2902,2025-03-19,South
+1100,5800,Asthma,Provider_D,1061,2025-02-03,Midwest
+1287,5801,Diabetes,Provider_C,2435,2025-01-15,West
+1263,5802,Injury,Provider_E,1471,2025-03-30,West
+1248,5803,COPD,Provider_C,4910,2025-03-29,Northeast
+1236,5804,Depression,Provider_A,1180,2025-01-15,Northeast
+1113,5805,Cancer,Provider_B,14943,2025-02-22,West
+1181,5806,Asthma,Provider_A,829,2025-02-01,West
+1384,5807,CKD,Provider_A,5677,2025-03-02,South
+1161,5808,Hypertension,Provider_E,2659,2025-01-24,West
+1098,5809,Asthma,Provider_B,751,2025-01-31,South
+1136,5810,Diabetes,Provider_B,1155,2025-03-21,South
+1062,5811,Depression,Provider_D,1746,2025-03-11,Midwest
+1022,5812,CKD,Provider_C,6485,2025-03-05,West
+1295,5813,Depression,Provider_D,707,2025-03-07,South
+1144,5814,Hypertension,Provider_E,1178,2025-01-07,South
+1277,5815,Diabetes,Provider_C,1698,2025-03-29,Northeast
+1398,5816,Diabetes,Provider_A,1765,2025-02-10,Northeast
+1108,5817,Hypertension,Provider_A,1714,2025-02-16,West
+1314,5818,Depression,Provider_B,1077,2025-01-31,West
+1176,5819,Hypertension,Provider_D,3302,2025-01-27,Northeast
+1215,5820,Cancer,Provider_C,11650,2025-02-21,West
+1068,5821,Injury,Provider_B,2695,2025-02-04,Midwest
+1121,5822,Heart Disease,Provider_D,6759,2025-01-19,South
+1243,5823,CKD,Provider_B,2630,2025-03-05,Northeast
+1069,5824,Injury,Provider_E,1882,2025-03-04,West
+1291,5825,Diabetes,Provider_A,2533,2025-01-08,South
+1111,5826,CKD,Provider_D,4468,2025-02-27,Midwest
+1185,5827,Heart Disease,Provider_C,4837,2025-01-03,West
+1211,5828,Diabetes,Provider_E,1028,2025-03-15,South
+1090,5829,Injury,Provider_C,1668,2025-02-11,West
+1345,5830,Asthma,Provider_D,646,2025-02-18,Midwest
+1075,5831,Depression,Provider_C,907,2025-03-22,Northeast
+1314,5832,Heart Disease,Provider_A,5278,2025-01-21,Midwest
+1335,5833,Hypertension,Provider_C,2232,2025-02-04,Northeast
+1228,5834,COPD,Provider_C,5669,2025-02-22,Northeast
+1065,5835,COPD,Provider_C,6544,2025-01-27,Midwest
+1086,5836,Hypertension,Provider_A,1667,2025-03-02,Midwest
+1204,5837,Heart Disease,Provider_A,5896,2025-02-03,Midwest
+1317,5838,Diabetes,Provider_D,1808,2025-01-30,West
+1321,5839,Diabetes,Provider_E,2290,2025-01-04,South
+1018,5840,Cancer,Provider_C,15695,2025-03-01,Northeast
+1140,5841,Heart Disease,Provider_B,5707,2025-03-17,South
+1306,5842,Asthma,Provider_E,663,2025-03-09,Northeast
+1178,5843,Asthma,Provider_B,614,2025-02-26,Midwest
+1158,5844,Hypertension,Provider_C,2528,2025-02-08,South
+1389,5845,CKD,Provider_C,4596,2025-03-02,West
+1274,5846,Diabetes,Provider_D,2435,2025-02-08,Northeast
+1150,5847,Heart Disease,Provider_A,6091,2025-01-25,West
+1211,5848,Depression,Provider_D,1538,2025-02-01,Northeast
+1200,5849,CKD,Provider_B,6177,2025-01-11,West
+1217,5850,Heart Disease,Provider_E,4899,2025-02-06,West
+1138,5851,Asthma,Provider_A,603,2025-01-18,South
+1149,5852,Diabetes,Provider_D,1586,2025-02-04,Northeast
+1165,5853,Diabetes,Provider_A,1135,2025-01-24,Midwest
+1053,5854,Hypertension,Provider_B,1836,2025-01-02,Northeast
+1253,5855,Diabetes,Provider_D,2140,2025-03-05,West
+1191,5856,Asthma,Provider_A,1309,2025-01-11,West
+1029,5857,Hypertension,Provider_D,571,2025-03-11,Midwest
+1241,5858,Diabetes,Provider_C,2539,2025-01-02,Northeast
+1128,5859,Hypertension,Provider_D,2511,2025-01-05,South
+1102,5860,Asthma,Provider_A,313,2025-03-02,South
+1166,5861,Diabetes,Provider_A,2781,2025-02-02,Midwest
+1247,5862,Heart Disease,Provider_B,6688,2025-01-07,West
+1058,5863,Hypertension,Provider_D,1482,2025-01-02,West
+1086,5864,COPD,Provider_E,4539,2025-02-20,Midwest
+1022,5865,Heart Disease,Provider_D,5805,2025-02-17,South
+1395,5866,Diabetes,Provider_B,1586,2025-01-12,Northeast
+1389,5867,Heart Disease,Provider_A,4745,2025-03-24,West
+1079,5868,Cancer,Provider_A,12921,2025-03-04,South
+1331,5869,COPD,Provider_D,7873,2025-01-03,South
+1353,5870,Hypertension,Provider_B,1159,2025-01-06,West
+1151,5871,Heart Disease,Provider_D,6148,2025-03-14,South
+1096,5872,Heart Disease,Provider_C,7365,2025-02-05,Northeast
+1284,5873,Diabetes,Provider_E,1200,2025-02-27,South
+1152,5874,CKD,Provider_E,6210,2025-02-28,West
+1195,5875,COPD,Provider_A,4507,2025-03-21,West
+1123,5876,Hypertension,Provider_A,1104,2025-01-25,Northeast
+1283,5877,Diabetes,Provider_C,1693,2025-02-22,West
+1329,5878,Hypertension,Provider_A,1961,2025-01-06,Midwest
+1017,5879,Diabetes,Provider_D,1527,2025-01-13,South
+1017,5880,Heart Disease,Provider_D,4573,2025-03-09,Northeast
+1026,5881,Hypertension,Provider_E,1236,2025-01-02,Midwest
+1107,5882,Heart Disease,Provider_A,7779,2025-03-23,Northeast
+1213,5883,CKD,Provider_A,5070,2025-03-09,West
+1021,5884,COPD,Provider_C,5025,2025-01-28,Midwest
+1372,5885,Hypertension,Provider_D,1733,2025-01-25,South
+1270,5886,Heart Disease,Provider_E,5992,2025-03-13,South
+1055,5887,COPD,Provider_E,3257,2025-03-28,West
+1235,5888,Cancer,Provider_D,12999,2025-01-22,Midwest
+1259,5889,Hypertension,Provider_B,1068,2025-02-15,Northeast
+1162,5890,Heart Disease,Provider_C,6141,2025-02-22,West
+1372,5891,Hypertension,Provider_B,1165,2025-02-18,South
+1393,5892,Heart Disease,Provider_C,4572,2025-02-27,West
+1372,5893,Diabetes,Provider_C,1995,2025-03-08,Midwest
+1070,5894,Injury,Provider_C,2753,2025-02-08,Midwest
+1162,5895,Diabetes,Provider_C,1759,2025-01-13,South
+1020,5896,Asthma,Provider_B,634,2025-02-03,South
+1120,5897,Hypertension,Provider_C,2387,2025-03-15,Midwest
+1205,5898,Heart Disease,Provider_B,6246,2025-02-11,Midwest
+1354,5899,Cancer,Provider_A,10218,2025-01-05,West
+1375,5900,CKD,Provider_D,5454,2025-01-08,Midwest
+1223,5901,Asthma,Provider_A,772,2025-03-25,South
+1309,5902,Depression,Provider_D,853,2025-02-09,Midwest
+1290,5903,Diabetes,Provider_E,1719,2025-01-20,South
+1026,5904,Cancer,Provider_D,10839,2025-03-18,Northeast
+1222,5905,Hypertension,Provider_D,1681,2025-01-17,South
+1173,5906,Diabetes,Provider_E,1596,2025-03-12,Midwest
+1257,5907,Asthma,Provider_B,974,2025-03-03,South
+1287,5908,Diabetes,Provider_D,1069,2025-03-13,South
+1127,5909,Hypertension,Provider_C,1148,2025-02-11,Northeast
+1351,5910,Depression,Provider_A,873,2025-03-27,Midwest
+1098,5911,Hypertension,Provider_E,2095,2025-02-09,Midwest
+1087,5912,Injury,Provider_E,2347,2025-03-21,Northeast
+1120,5913,Diabetes,Provider_C,1944,2025-01-11,South
+1058,5914,COPD,Provider_B,6339,2025-02-06,South
+1057,5915,Hypertension,Provider_D,1879,2025-02-12,Midwest
+1108,5916,COPD,Provider_B,3581,2025-03-11,South
+1248,5917,Heart Disease,Provider_B,5830,2025-02-18,Midwest
+1299,5918,Depression,Provider_E,1356,2025-02-02,Midwest
+1357,5919,Heart Disease,Provider_A,7075,2025-03-25,Northeast
+1005,5920,Diabetes,Provider_C,2997,2025-01-14,West
+1333,5921,Hypertension,Provider_D,1944,2025-02-10,Midwest
+1249,5922,Depression,Provider_E,1529,2025-01-24,Midwest
+1288,5923,Depression,Provider_A,2190,2025-02-01,Midwest
+1272,5924,Hypertension,Provider_D,2705,2025-01-21,Northeast
+1182,5925,Heart Disease,Provider_B,6262,2025-01-08,West
+1321,5926,Hypertension,Provider_D,2207,2025-03-13,Midwest
+1175,5927,Depression,Provider_B,1110,2025-02-18,Midwest
+1267,5928,Injury,Provider_E,2227,2025-02-23,South
+1160,5929,Depression,Provider_C,1429,2025-03-11,Northeast
+1068,5930,Diabetes,Provider_B,1460,2025-01-18,South
+1269,5931,Depression,Provider_D,1782,2025-03-25,South
+1290,5932,Depression,Provider_C,575,2025-03-13,Midwest
+1095,5933,Hypertension,Provider_B,1603,2025-02-10,Midwest
+1212,5934,Injury,Provider_C,2784,2025-03-23,Northeast
+1399,5935,Diabetes,Provider_B,1604,2025-01-04,South
+1391,5936,Injury,Provider_E,1670,2025-03-19,West
+1119,5937,Hypertension,Provider_A,1622,2025-01-11,West
+1353,5938,COPD,Provider_B,2851,2025-03-25,Northeast
+1252,5939,Asthma,Provider_B,1317,2025-01-29,South
+1017,5940,Asthma,Provider_A,976,2025-02-22,West
+1104,5941,COPD,Provider_A,6263,2025-02-26,South
+1316,5942,Asthma,Provider_C,433,2025-02-01,Northeast
+1312,5943,COPD,Provider_D,5412,2025-02-20,West
+1314,5944,Depression,Provider_E,1541,2025-03-08,Midwest
+1022,5945,Depression,Provider_B,1480,2025-01-06,Northeast
+1286,5946,Hypertension,Provider_A,642,2025-02-07,South
+1397,5947,CKD,Provider_D,5424,2025-02-24,South
+1151,5948,Heart Disease,Provider_A,6791,2025-03-01,South
+1370,5949,Asthma,Provider_B,611,2025-02-20,South
+1212,5950,Hypertension,Provider_A,1000,2025-02-28,South
+1104,5951,Depression,Provider_A,860,2025-02-11,West
+1355,5952,Heart Disease,Provider_B,7234,2025-01-12,Midwest
+1186,5953,Diabetes,Provider_D,2230,2025-02-18,South
+1282,5954,Hypertension,Provider_B,2625,2025-03-14,West
+1084,5955,Depression,Provider_B,623,2025-02-23,Midwest
+1158,5956,Hypertension,Provider_D,2341,2025-03-22,West
+1104,5957,Diabetes,Provider_C,2963,2025-02-28,Midwest
+1255,5958,Depression,Provider_E,1418,2025-03-19,Midwest
+1302,5959,Heart Disease,Provider_D,5256,2025-02-26,Northeast
+1041,5960,Heart Disease,Provider_A,5628,2025-03-12,South
+1107,5961,Diabetes,Provider_B,2631,2025-03-25,Midwest
+1179,5962,Diabetes,Provider_A,1966,2025-02-12,West
+1214,5963,Injury,Provider_B,2078,2025-03-20,West
+1339,5964,Cancer,Provider_E,11988,2025-02-28,South
+1019,5965,Diabetes,Provider_C,1232,2025-02-17,West
+1195,5966,CKD,Provider_D,3898,2025-02-07,Midwest
+1141,5967,Hypertension,Provider_D,1855,2025-03-31,South
+1108,5968,Heart Disease,Provider_A,5668,2025-03-03,Midwest
+1362,5969,Hypertension,Provider_E,993,2025-02-03,West
+1270,5970,Heart Disease,Provider_E,4676,2025-01-17,West
+1374,5971,Heart Disease,Provider_D,4844,2025-03-20,South
+1120,5972,Cancer,Provider_B,16156,2025-01-16,Midwest
+1061,5973,COPD,Provider_B,4752,2025-02-22,Northeast
+1024,5974,Hypertension,Provider_E,1217,2025-01-02,South
+1131,5975,COPD,Provider_C,3080,2025-03-06,West
+1282,5976,Hypertension,Provider_A,1498,2025-03-29,Midwest
+1292,5977,Heart Disease,Provider_A,7304,2025-01-25,South
+1170,5978,CKD,Provider_D,3661,2025-01-05,Northeast
+1322,5979,Asthma,Provider_E,627,2025-03-01,West
+1212,5980,Depression,Provider_A,1145,2025-03-14,West
+1275,5981,Diabetes,Provider_E,1284,2025-02-15,West
+1034,5982,Injury,Provider_C,3316,2025-02-13,Midwest
+1085,5983,Heart Disease,Provider_D,5783,2025-03-18,South
+1060,5984,Depression,Provider_C,1177,2025-01-05,West
+1122,5985,Hypertension,Provider_C,2053,2025-03-09,South
+1155,5986,Diabetes,Provider_C,2355,2025-01-26,Midwest
+1013,5987,COPD,Provider_E,3826,2025-01-25,South
+1175,5988,Depression,Provider_E,1703,2025-02-11,West
+1265,5989,Cancer,Provider_B,16764,2025-01-05,South
+1236,5990,Hypertension,Provider_E,1732,2025-01-01,Midwest
+1305,5991,Depression,Provider_C,1311,2025-01-06,Northeast
+1053,5992,Heart Disease,Provider_C,6114,2025-03-15,Midwest
+1108,5993,Hypertension,Provider_B,944,2025-02-05,West
+1273,5994,Hypertension,Provider_D,2083,2025-02-04,Midwest
+1008,5995,Injury,Provider_E,2715,2025-01-27,Midwest
+1278,5996,Hypertension,Provider_C,2815,2025-01-19,West
+1294,5997,Hypertension,Provider_A,1422,2025-03-20,West
+1174,5998,Heart Disease,Provider_A,3787,2025-01-04,South
+1055,5999,Hypertension,Provider_A,1964,2025-02-20,Northeast
+1092,6000,Cancer,Provider_E,10338,2025-03-20,Northeast
+1102,6001,Cancer,Provider_E,14124,2025-03-01,Midwest
+1291,6002,Diabetes,Provider_D,1480,2025-02-28,Midwest
+1393,6003,Asthma,Provider_B,1300,2025-01-19,South
+1316,6004,Hypertension,Provider_C,1523,2025-01-24,Northeast
+1167,6005,Asthma,Provider_A,478,2025-03-02,Midwest
+1058,6006,Hypertension,Provider_D,1891,2025-02-06,South
+1066,6007,Asthma,Provider_D,494,2025-02-11,Midwest
+1285,6008,Heart Disease,Provider_C,5066,2025-02-21,Northeast
+1125,6009,Heart Disease,Provider_D,5403,2025-01-09,Northeast
+1175,6010,Diabetes,Provider_E,1299,2025-02-25,Northeast
+1356,6011,Hypertension,Provider_A,1574,2025-01-15,Northeast
+1304,6012,Heart Disease,Provider_C,7676,2025-02-26,Midwest
+1036,6013,Heart Disease,Provider_E,9351,2025-02-11,Northeast
+1254,6014,Heart Disease,Provider_A,7281,2025-01-28,Midwest
+1387,6015,Heart Disease,Provider_A,3139,2025-03-26,South
+1077,6016,Asthma,Provider_C,725,2025-03-20,Northeast
+1349,6017,Depression,Provider_C,1075,2025-02-25,West
+1368,6018,Injury,Provider_C,4542,2025-03-16,Midwest
+1207,6019,CKD,Provider_C,4679,2025-02-17,Midwest
+1282,6020,Injury,Provider_A,3231,2025-01-15,West
+1121,6021,Asthma,Provider_E,439,2025-03-22,Northeast
+1163,6022,Cancer,Provider_D,7754,2025-02-25,Northeast
+1244,6023,Diabetes,Provider_E,1552,2025-02-16,Northeast
+1214,6024,Diabetes,Provider_B,1896,2025-01-02,South
+1370,6025,Depression,Provider_D,1231,2025-01-11,South
+1071,6026,Heart Disease,Provider_D,4748,2025-03-31,Northeast
+1093,6027,Asthma,Provider_D,707,2025-02-19,Northeast
+1182,6028,Hypertension,Provider_D,827,2025-03-15,Midwest
+1365,6029,Asthma,Provider_D,905,2025-01-05,West
+1020,6030,Heart Disease,Provider_C,3718,2025-03-16,Midwest
+1073,6031,COPD,Provider_E,4712,2025-03-01,West
+1265,6032,Diabetes,Provider_E,827,2025-02-01,Midwest
+1343,6033,Diabetes,Provider_E,1970,2025-03-20,West
+1028,6034,Depression,Provider_E,366,2025-03-02,Midwest
+1294,6035,COPD,Provider_D,5243,2025-02-07,West
+1149,6036,Diabetes,Provider_E,1744,2025-03-14,West
+1297,6037,Diabetes,Provider_A,2643,2025-03-21,West
+1014,6038,Hypertension,Provider_A,2729,2025-03-06,South
+1130,6039,Diabetes,Provider_C,2287,2025-02-02,West
+1008,6040,COPD,Provider_E,4378,2025-03-17,South
+1190,6041,CKD,Provider_C,2743,2025-03-04,South
+1093,6042,COPD,Provider_A,6080,2025-01-11,West
+1079,6043,CKD,Provider_D,4171,2025-01-31,Northeast
+1339,6044,Asthma,Provider_B,872,2025-03-15,South
+1329,6045,Hypertension,Provider_A,1250,2025-01-22,Midwest
+1238,6046,Hypertension,Provider_C,1893,2025-03-10,Northeast
+1200,6047,Asthma,Provider_B,1352,2025-01-02,Northeast
+1148,6048,Depression,Provider_D,1002,2025-03-28,Northeast
+1022,6049,Diabetes,Provider_E,2475,2025-02-25,West
+1313,6050,Depression,Provider_C,1180,2025-02-04,West
+1336,6051,Heart Disease,Provider_D,6678,2025-03-28,South
+1302,6052,COPD,Provider_E,4222,2025-03-28,West
+1281,6053,Diabetes,Provider_A,1448,2025-01-02,Midwest
+1211,6054,Diabetes,Provider_A,1893,2025-02-14,Northeast
+1099,6055,Diabetes,Provider_E,2280,2025-01-08,Midwest
+1305,6056,Heart Disease,Provider_B,7749,2025-01-16,Midwest
+1193,6057,Heart Disease,Provider_E,7055,2025-01-15,South
+1357,6058,Diabetes,Provider_C,2588,2025-03-26,Northeast
+1142,6059,COPD,Provider_C,3831,2025-01-21,West
+1400,6060,Diabetes,Provider_A,1695,2025-02-19,Northeast
+1136,6061,Diabetes,Provider_A,1983,2025-01-26,Northeast
+1313,6062,Hypertension,Provider_D,1183,2025-01-19,Midwest
+1315,6063,Heart Disease,Provider_D,5597,2025-01-14,West
+1018,6064,Diabetes,Provider_E,2499,2025-02-27,West
+1335,6065,Heart Disease,Provider_A,6207,2025-02-04,Northeast
+1078,6066,Cancer,Provider_D,10644,2025-03-07,Midwest
+1245,6067,Asthma,Provider_A,403,2025-01-01,South
+1197,6068,Injury,Provider_D,100,2025-03-14,Midwest
+1171,6069,Cancer,Provider_D,9959,2025-03-22,Midwest
+1332,6070,Diabetes,Provider_E,2349,2025-01-11,West
+1149,6071,Heart Disease,Provider_B,3869,2025-02-19,Midwest
+1339,6072,Diabetes,Provider_D,1540,2025-03-22,Midwest
+1324,6073,Asthma,Provider_B,578,2025-01-05,South
+1099,6074,Diabetes,Provider_E,985,2025-03-04,South
+1330,6075,Hypertension,Provider_E,2484,2025-01-03,Northeast
+1019,6076,Hypertension,Provider_C,2601,2025-02-21,Midwest
+1342,6077,Heart Disease,Provider_E,7840,2025-03-16,South
+1120,6078,Depression,Provider_A,943,2025-03-04,South
+1317,6079,Diabetes,Provider_B,1242,2025-01-23,Midwest
+1324,6080,Diabetes,Provider_C,927,2025-02-28,Midwest
+1033,6081,CKD,Provider_A,3033,2025-03-05,Midwest
+1305,6082,COPD,Provider_B,2539,2025-01-26,Midwest
+1378,6083,Cancer,Provider_C,14450,2025-03-29,Midwest
+1295,6084,Heart Disease,Provider_C,4869,2025-01-06,South
+1062,6085,Hypertension,Provider_D,1500,2025-03-31,South
+1190,6086,Heart Disease,Provider_D,6666,2025-03-16,South
+1324,6087,Heart Disease,Provider_B,6174,2025-03-04,Midwest
+1042,6088,Diabetes,Provider_B,1392,2025-03-25,Midwest
+1356,6089,CKD,Provider_D,3955,2025-01-27,South
+1074,6090,Heart Disease,Provider_E,6062,2025-02-22,Northeast
+1355,6091,Diabetes,Provider_B,2170,2025-03-20,Northeast
+1046,6092,Heart Disease,Provider_C,7099,2025-02-23,West
+1061,6093,Injury,Provider_A,2216,2025-03-11,West
+1260,6094,Diabetes,Provider_B,2170,2025-01-07,West
+1351,6095,CKD,Provider_D,6509,2025-01-23,Northeast
+1082,6096,Cancer,Provider_A,10647,2025-03-24,Midwest
+1129,6097,Hypertension,Provider_D,2110,2025-01-14,Midwest
+1380,6098,Diabetes,Provider_E,1952,2025-01-21,South
+1060,6099,Diabetes,Provider_B,1125,2025-03-17,Northeast
+1297,6100,Hypertension,Provider_B,1896,2025-01-30,West
+1051,6101,Hypertension,Provider_D,1275,2025-02-18,South
+1113,6102,Diabetes,Provider_E,2059,2025-01-07,Northeast
+1313,6103,Asthma,Provider_D,793,2025-01-18,West
+1235,6104,Cancer,Provider_C,11606,2025-01-26,West
+1292,6105,Diabetes,Provider_B,1931,2025-03-01,Midwest
+1235,6106,Asthma,Provider_C,478,2025-02-07,South
+1327,6107,Injury,Provider_B,1343,2025-01-12,South
+1211,6108,Depression,Provider_D,760,2025-03-17,South
+1008,6109,COPD,Provider_B,4721,2025-02-11,South
+1223,6110,Heart Disease,Provider_E,7252,2025-03-15,South
+1023,6111,Diabetes,Provider_D,1427,2025-02-24,Midwest
+1272,6112,Hypertension,Provider_A,1845,2025-03-05,Northeast
+1007,6113,Cancer,Provider_D,15829,2025-01-17,South
+1184,6114,Hypertension,Provider_A,1626,2025-03-03,Midwest
+1236,6115,Depression,Provider_E,992,2025-02-28,Midwest
+1238,6116,COPD,Provider_D,3191,2025-02-17,South
+1001,6117,Depression,Provider_A,753,2025-03-30,Northeast
+1171,6118,Heart Disease,Provider_C,5337,2025-02-04,Northeast
+1295,6119,COPD,Provider_A,2934,2025-01-08,West
+1264,6120,Depression,Provider_C,868,2025-01-15,Midwest
+1021,6121,Hypertension,Provider_B,2250,2025-03-13,Midwest
+1364,6122,COPD,Provider_B,2817,2025-01-31,West
+1378,6123,Depression,Provider_E,1057,2025-01-29,South
+1165,6124,Hypertension,Provider_C,2345,2025-02-05,Northeast
+1232,6125,Asthma,Provider_E,997,2025-03-02,Midwest
+1364,6126,Heart Disease,Provider_E,4049,2025-02-27,West
+1355,6127,CKD,Provider_A,3017,2025-02-28,South
+1045,6128,Diabetes,Provider_B,2172,2025-01-10,West
+1357,6129,Diabetes,Provider_B,2105,2025-03-08,South
+1322,6130,Diabetes,Provider_D,1428,2025-03-02,South
+1331,6131,Diabetes,Provider_B,2333,2025-01-03,Midwest
+1119,6132,CKD,Provider_E,2957,2025-02-22,West
+1168,6133,Asthma,Provider_E,692,2025-02-28,Northeast
+1156,6134,Heart Disease,Provider_C,6210,2025-02-03,South
+1148,6135,COPD,Provider_A,5645,2025-02-15,South
+1146,6136,Asthma,Provider_B,722,2025-03-10,South
+1363,6137,Cancer,Provider_B,19874,2025-01-31,South
+1060,6138,Diabetes,Provider_C,1774,2025-02-26,South
+1288,6139,Cancer,Provider_C,13911,2025-01-19,West
+1191,6140,Asthma,Provider_B,1168,2025-01-16,West
+1256,6141,COPD,Provider_D,3914,2025-01-20,West
+1003,6142,Injury,Provider_E,1949,2025-03-24,West
+1149,6143,Injury,Provider_E,1328,2025-03-14,South
+1374,6144,Depression,Provider_D,1547,2025-03-30,West
+1021,6145,Diabetes,Provider_E,2244,2025-02-09,Midwest
+1013,6146,Asthma,Provider_B,984,2025-02-15,Northeast
+1329,6147,Diabetes,Provider_E,1910,2025-02-05,South
+1101,6148,Diabetes,Provider_E,1678,2025-03-28,Northeast
+1263,6149,Hypertension,Provider_D,1573,2025-03-19,West
+1310,6150,Asthma,Provider_A,1251,2025-02-20,West
+1190,6151,Hypertension,Provider_A,2742,2025-02-14,West
+1180,6152,Hypertension,Provider_D,1709,2025-01-28,Midwest
+1213,6153,CKD,Provider_C,3211,2025-02-24,South
+1374,6154,Depression,Provider_B,1318,2025-01-19,Midwest
+1269,6155,Injury,Provider_A,3075,2025-01-12,Northeast
+1004,6156,Asthma,Provider_C,456,2025-01-23,Northeast
+1387,6157,Depression,Provider_B,983,2025-02-18,South
+1149,6158,Heart Disease,Provider_A,5361,2025-03-16,West
+1238,6159,Hypertension,Provider_A,2524,2025-02-03,South
+1154,6160,Injury,Provider_D,1867,2025-03-25,Midwest
+1092,6161,Asthma,Provider_B,686,2025-01-16,Midwest
+1392,6162,Hypertension,Provider_A,1162,2025-03-16,West
+1133,6163,Heart Disease,Provider_D,6196,2025-02-17,Midwest
+1263,6164,COPD,Provider_A,3912,2025-01-21,West
+1237,6165,Depression,Provider_B,1089,2025-01-21,West
+1028,6166,Hypertension,Provider_D,1617,2025-01-07,West
+1040,6167,Asthma,Provider_B,1256,2025-03-18,Midwest
+1386,6168,Diabetes,Provider_C,1947,2025-03-29,West
+1358,6169,Cancer,Provider_A,9728,2025-01-19,West
+1007,6170,Diabetes,Provider_C,649,2025-03-04,West
+1084,6171,Diabetes,Provider_B,2509,2025-01-25,South
+1287,6172,Heart Disease,Provider_E,5420,2025-02-23,Midwest
+1068,6173,Depression,Provider_D,1239,2025-02-09,West
+1354,6174,Hypertension,Provider_D,1763,2025-01-23,West
+1061,6175,Hypertension,Provider_B,1659,2025-02-09,South
+1065,6176,Diabetes,Provider_A,1823,2025-03-30,Northeast
+1010,6177,COPD,Provider_D,3917,2025-01-26,Midwest
+1056,6178,Diabetes,Provider_E,2136,2025-03-02,Midwest
+1034,6179,Hypertension,Provider_A,2111,2025-01-16,Midwest
+1309,6180,Diabetes,Provider_B,1644,2025-03-27,South
+1383,6181,Depression,Provider_E,1340,2025-02-15,West
+1083,6182,Depression,Provider_E,1034,2025-03-06,South
+1297,6183,COPD,Provider_E,4265,2025-01-25,South
+1145,6184,Diabetes,Provider_E,2999,2025-01-13,Midwest
+1363,6185,Asthma,Provider_E,590,2025-02-26,South
+1345,6186,Injury,Provider_B,1345,2025-02-18,West
+1209,6187,Diabetes,Provider_C,2131,2025-03-01,Midwest
+1057,6188,Asthma,Provider_D,819,2025-02-06,West
+1168,6189,Asthma,Provider_D,869,2025-02-28,West
+1308,6190,COPD,Provider_D,1596,2025-03-12,South
+1220,6191,Diabetes,Provider_A,2756,2025-03-28,Northeast
+1189,6192,Diabetes,Provider_D,986,2025-02-20,Midwest
+1044,6193,Diabetes,Provider_D,2133,2025-03-30,Northeast
+1303,6194,Injury,Provider_B,2918,2025-02-16,Midwest
+1305,6195,CKD,Provider_D,4330,2025-01-30,Midwest
+1218,6196,COPD,Provider_C,5555,2025-03-24,West
+1342,6197,Heart Disease,Provider_D,5508,2025-03-07,Northeast
+1143,6198,Diabetes,Provider_D,1796,2025-01-16,Midwest
+1322,6199,Depression,Provider_A,1669,2025-01-07,Midwest
+1035,6200,Asthma,Provider_A,688,2025-02-18,South
+1156,6201,Heart Disease,Provider_A,5184,2025-03-26,Midwest
+1385,6202,Asthma,Provider_D,804,2025-01-26,Northeast
+1259,6203,Hypertension,Provider_C,2478,2025-01-05,Midwest
+1221,6204,Depression,Provider_A,1046,2025-02-27,Northeast
+1236,6205,Diabetes,Provider_B,2335,2025-01-22,West
+1252,6206,Asthma,Provider_C,934,2025-03-04,Northeast
+1252,6207,Cancer,Provider_E,8123,2025-03-02,Northeast
+1288,6208,Depression,Provider_E,1155,2025-02-20,Midwest
+1194,6209,Heart Disease,Provider_C,7998,2025-02-11,West
+1032,6210,Diabetes,Provider_A,1225,2025-02-16,South
+1014,6211,COPD,Provider_C,6106,2025-01-13,Northeast
+1220,6212,Hypertension,Provider_C,2221,2025-02-14,Northeast
+1121,6213,Heart Disease,Provider_E,6389,2025-03-30,Midwest
+1034,6214,Depression,Provider_A,1552,2025-01-22,West
+1236,6215,Heart Disease,Provider_D,6164,2025-02-04,Northeast
+1011,6216,Cancer,Provider_E,9853,2025-02-10,Midwest
+1294,6217,Diabetes,Provider_D,2214,2025-03-30,Midwest
+1346,6218,Diabetes,Provider_D,1371,2025-01-22,West
+1224,6219,Diabetes,Provider_A,1423,2025-02-06,South
+1136,6220,Diabetes,Provider_E,729,2025-01-29,Northeast
+1368,6221,CKD,Provider_A,2369,2025-02-04,West
+1035,6222,Heart Disease,Provider_E,6669,2025-02-24,Northeast
+1334,6223,CKD,Provider_E,6570,2025-02-25,West
+1340,6224,Heart Disease,Provider_B,5985,2025-02-21,Northeast
+1344,6225,COPD,Provider_B,5944,2025-03-22,Midwest
+1361,6226,Asthma,Provider_B,602,2025-01-28,Northeast
+1240,6227,Hypertension,Provider_E,852,2025-03-14,Northeast
+1373,6228,Heart Disease,Provider_E,4918,2025-02-16,South
+1383,6229,Cancer,Provider_C,12519,2025-02-22,Northeast
+1164,6230,Depression,Provider_A,1165,2025-02-22,South
+1083,6231,Hypertension,Provider_E,2290,2025-02-21,South
+1123,6232,Diabetes,Provider_B,1950,2025-02-01,Midwest
+1249,6233,Heart Disease,Provider_D,4762,2025-03-24,Northeast
+1019,6234,Diabetes,Provider_C,1742,2025-01-04,South
+1338,6235,Heart Disease,Provider_A,8702,2025-01-03,Northeast
+1029,6236,Depression,Provider_A,1156,2025-03-19,West
+1209,6237,Depression,Provider_A,1338,2025-01-18,Northeast
+1121,6238,Diabetes,Provider_E,1394,2025-03-08,Midwest
+1397,6239,Depression,Provider_C,747,2025-01-12,Northeast
+1122,6240,Heart Disease,Provider_C,5782,2025-03-16,West
+1381,6241,Hypertension,Provider_D,717,2025-01-19,South
+1055,6242,Diabetes,Provider_C,1778,2025-02-22,Northeast
+1252,6243,Heart Disease,Provider_A,8000,2025-03-11,West
+1217,6244,Asthma,Provider_B,589,2025-01-19,West
+1158,6245,Diabetes,Provider_E,2521,2025-03-26,Midwest
+1028,6246,Cancer,Provider_B,8793,2025-03-12,West
+1359,6247,Hypertension,Provider_A,2367,2025-02-26,South
+1199,6248,Diabetes,Provider_D,2741,2025-02-08,West
+1121,6249,Hypertension,Provider_B,2399,2025-03-22,Northeast
+1163,6250,Depression,Provider_D,1697,2025-02-05,Midwest
+1252,6251,Asthma,Provider_D,484,2025-02-24,West
+1052,6252,CKD,Provider_C,2795,2025-02-15,Midwest
+1281,6253,COPD,Provider_D,5425,2025-01-07,Midwest
+1329,6254,Heart Disease,Provider_D,4287,2025-01-01,South
+1161,6255,Heart Disease,Provider_A,7233,2025-02-01,South
+1265,6256,Cancer,Provider_B,6180,2025-02-10,Northeast
+1069,6257,Hypertension,Provider_E,2166,2025-02-06,West
+1102,6258,Diabetes,Provider_C,2829,2025-02-20,South
+1293,6259,Hypertension,Provider_A,787,2025-01-12,South
+1237,6260,Diabetes,Provider_B,1200,2025-02-21,Midwest
+1077,6261,Diabetes,Provider_C,1251,2025-03-14,South
+1061,6262,Diabetes,Provider_E,2126,2025-02-28,Northeast
+1115,6263,Cancer,Provider_B,8902,2025-02-06,West
+1383,6264,Asthma,Provider_B,107,2025-01-27,Northeast
+1145,6265,COPD,Provider_B,2193,2025-01-24,Northeast
+1210,6266,COPD,Provider_A,4619,2025-02-03,West
+1128,6267,Hypertension,Provider_D,2454,2025-01-02,Midwest
+1241,6268,Diabetes,Provider_C,1938,2025-03-29,Northeast
+1217,6269,COPD,Provider_C,5647,2025-01-13,Midwest
+1286,6270,Diabetes,Provider_C,3502,2025-03-02,South
+1344,6271,Injury,Provider_E,724,2025-01-01,Midwest
+1130,6272,Asthma,Provider_D,824,2025-02-20,West
+1287,6273,Diabetes,Provider_B,1518,2025-01-22,West
+1258,6274,Asthma,Provider_C,1299,2025-01-17,Northeast
+1222,6275,Diabetes,Provider_A,2304,2025-01-06,West
+1066,6276,Asthma,Provider_C,773,2025-02-25,West
+1314,6277,CKD,Provider_C,6903,2025-02-25,West
+1085,6278,Hypertension,Provider_D,2329,2025-03-13,South
+1226,6279,Diabetes,Provider_B,1099,2025-01-30,Midwest
+1094,6280,Diabetes,Provider_C,100,2025-03-01,South
+1254,6281,Diabetes,Provider_C,2562,2025-02-28,Northeast
+1253,6282,Diabetes,Provider_B,2805,2025-02-14,Midwest
+1093,6283,CKD,Provider_E,5839,2025-03-14,West
+1340,6284,Heart Disease,Provider_E,6100,2025-03-09,Midwest
+1040,6285,Hypertension,Provider_D,1423,2025-02-12,Midwest
+1014,6286,Hypertension,Provider_A,556,2025-02-17,Northeast
+1166,6287,Diabetes,Provider_A,1007,2025-03-26,Northeast
+1246,6288,Asthma,Provider_C,1330,2025-02-12,Midwest
+1232,6289,Hypertension,Provider_E,1634,2025-01-28,South
+1025,6290,CKD,Provider_C,4441,2025-01-08,West
+1309,6291,Hypertension,Provider_D,1045,2025-01-23,West
+1123,6292,Injury,Provider_D,2486,2025-01-03,Midwest
+1400,6293,Asthma,Provider_B,756,2025-02-08,Midwest
+1252,6294,CKD,Provider_C,3352,2025-02-15,South
+1263,6295,Diabetes,Provider_D,822,2025-03-02,Northeast
+1138,6296,Heart Disease,Provider_D,6773,2025-02-24,Midwest
+1223,6297,Heart Disease,Provider_A,4080,2025-03-07,Midwest
+1175,6298,Injury,Provider_B,1062,2025-03-05,South
+1043,6299,Hypertension,Provider_D,1652,2025-03-03,Midwest
+1154,6300,Diabetes,Provider_B,1303,2025-02-01,West
+1025,6301,Heart Disease,Provider_A,5818,2025-03-07,Midwest
+1218,6302,Asthma,Provider_D,896,2025-02-15,West
+1258,6303,Diabetes,Provider_D,2047,2025-01-24,South
+1202,6304,Diabetes,Provider_D,1235,2025-02-10,West
+1344,6305,Asthma,Provider_C,727,2025-01-24,West
+1109,6306,Diabetes,Provider_E,2382,2025-03-28,West
+1003,6307,Hypertension,Provider_A,2259,2025-03-25,South
+1245,6308,Asthma,Provider_D,304,2025-02-08,Northeast
+1185,6309,Cancer,Provider_D,6509,2025-01-12,West
+1065,6310,Diabetes,Provider_B,1671,2025-01-03,Midwest
+1014,6311,Diabetes,Provider_B,1434,2025-02-25,South
+1321,6312,Depression,Provider_E,1059,2025-01-12,South
+1243,6313,Asthma,Provider_A,1217,2025-01-20,South
+1379,6314,Cancer,Provider_D,14533,2025-01-03,Northeast
+1104,6315,Hypertension,Provider_D,1186,2025-02-12,Midwest
+1005,6316,Diabetes,Provider_D,1734,2025-03-05,Northeast
+1284,6317,Injury,Provider_A,1126,2025-02-21,Northeast
+1249,6318,Asthma,Provider_E,818,2025-01-30,Northeast
+1217,6319,Heart Disease,Provider_E,4207,2025-02-04,Midwest
+1332,6320,Asthma,Provider_D,589,2025-03-05,Midwest
+1230,6321,Cancer,Provider_A,8986,2025-02-06,South
+1372,6322,Diabetes,Provider_C,1002,2025-01-30,Northeast
+1351,6323,Hypertension,Provider_E,1761,2025-01-17,Northeast
+1151,6324,COPD,Provider_D,3847,2025-03-28,Northeast
+1242,6325,COPD,Provider_B,3572,2025-02-06,South
+1354,6326,COPD,Provider_D,5010,2025-01-23,South
+1052,6327,COPD,Provider_D,6055,2025-01-31,West
+1108,6328,Heart Disease,Provider_A,5450,2025-02-03,West
+1258,6329,Diabetes,Provider_A,2075,2025-02-25,West
+1059,6330,Heart Disease,Provider_A,5932,2025-03-04,South
+1182,6331,COPD,Provider_E,5593,2025-01-20,West
+1354,6332,Depression,Provider_E,1584,2025-01-07,Midwest
+1235,6333,Injury,Provider_A,1818,2025-03-20,Midwest
+1313,6334,COPD,Provider_A,5834,2025-03-06,Midwest
+1106,6335,Depression,Provider_B,1546,2025-02-26,West
+1391,6336,Asthma,Provider_A,536,2025-03-24,South
+1063,6337,CKD,Provider_D,6176,2025-01-01,Northeast
+1126,6338,CKD,Provider_D,3993,2025-02-06,West
+1191,6339,Cancer,Provider_D,11960,2025-03-22,West
+1341,6340,Hypertension,Provider_E,2210,2025-01-30,Northeast
+1210,6341,Depression,Provider_E,1522,2025-01-04,West
+1227,6342,Diabetes,Provider_A,1479,2025-01-11,Midwest
+1396,6343,Diabetes,Provider_A,2316,2025-01-05,Northeast
+1339,6344,Depression,Provider_B,1910,2025-03-22,Midwest
+1267,6345,Injury,Provider_D,2020,2025-03-29,Northeast
+1359,6346,Heart Disease,Provider_C,7213,2025-02-14,West
+1271,6347,Heart Disease,Provider_B,6060,2025-02-27,Northeast
+1330,6348,Diabetes,Provider_E,1182,2025-03-31,Northeast
+1333,6349,Asthma,Provider_B,1353,2025-01-11,West
+1019,6350,Heart Disease,Provider_D,7224,2025-03-08,South
+1048,6351,Asthma,Provider_C,887,2025-03-23,West
+1082,6352,Diabetes,Provider_E,2052,2025-01-31,West
+1217,6353,Injury,Provider_A,1607,2025-02-17,Midwest
+1133,6354,Heart Disease,Provider_C,6147,2025-01-07,Midwest
+1230,6355,Hypertension,Provider_A,372,2025-02-13,Northeast
+1121,6356,CKD,Provider_E,3958,2025-02-14,South
+1367,6357,Heart Disease,Provider_B,8118,2025-03-08,Northeast
+1378,6358,Hypertension,Provider_C,1476,2025-02-16,South
+1218,6359,CKD,Provider_A,4691,2025-01-08,Midwest
+1218,6360,Depression,Provider_D,1730,2025-02-27,South
+1207,6361,Heart Disease,Provider_E,7062,2025-02-03,Northeast
+1300,6362,Asthma,Provider_D,1215,2025-03-30,Northeast
+1214,6363,CKD,Provider_B,3915,2025-03-04,South
+1365,6364,Asthma,Provider_E,979,2025-03-30,Midwest
+1383,6365,Diabetes,Provider_E,2460,2025-01-16,West
+1309,6366,Depression,Provider_A,1096,2025-02-17,Midwest
+1079,6367,Diabetes,Provider_C,1725,2025-02-08,West
+1151,6368,Asthma,Provider_B,278,2025-03-17,South
+1157,6369,Depression,Provider_B,1643,2025-03-04,South
+1002,6370,Diabetes,Provider_C,1119,2025-01-06,Midwest
+1290,6371,Asthma,Provider_C,1093,2025-03-02,Northeast
+1369,6372,CKD,Provider_B,3170,2025-03-06,South
+1342,6373,Asthma,Provider_C,515,2025-03-21,Midwest
+1341,6374,Heart Disease,Provider_D,5756,2025-02-20,South
+1344,6375,Depression,Provider_C,1303,2025-01-22,Midwest
+1363,6376,Diabetes,Provider_C,1434,2025-03-24,Midwest
+1317,6377,Heart Disease,Provider_A,5642,2025-03-02,South
+1258,6378,Depression,Provider_A,1157,2025-01-03,South
+1362,6379,CKD,Provider_E,5304,2025-01-11,Northeast
+1274,6380,Heart Disease,Provider_D,6210,2025-03-04,Midwest
+1224,6381,Diabetes,Provider_A,1700,2025-02-18,West
+1132,6382,Diabetes,Provider_A,2084,2025-02-06,South
+1046,6383,Diabetes,Provider_D,2162,2025-01-08,South
+1315,6384,Injury,Provider_B,2091,2025-01-08,Midwest
+1073,6385,Asthma,Provider_C,1030,2025-02-18,West
+1062,6386,Diabetes,Provider_B,1090,2025-03-05,South
+1059,6387,Hypertension,Provider_C,1761,2025-03-12,Northeast
+1209,6388,Diabetes,Provider_A,1927,2025-03-23,Northeast
+1138,6389,Heart Disease,Provider_E,9110,2025-02-01,Midwest
+1391,6390,Heart Disease,Provider_B,5476,2025-03-14,West
+1326,6391,Asthma,Provider_B,969,2025-03-11,West
+1087,6392,COPD,Provider_E,4448,2025-03-13,Northeast
+1238,6393,Injury,Provider_E,2210,2025-03-25,West
+1086,6394,Diabetes,Provider_D,1794,2025-03-18,West
+1180,6395,CKD,Provider_B,6311,2025-01-06,West
+1083,6396,COPD,Provider_E,6070,2025-02-08,Midwest
+1072,6397,COPD,Provider_C,5492,2025-01-27,Northeast
+1313,6398,Asthma,Provider_C,864,2025-03-23,West
+1232,6399,Hypertension,Provider_C,2800,2025-01-27,West
+1236,6400,Injury,Provider_C,3406,2025-03-30,Midwest
+1312,6401,Asthma,Provider_A,1405,2025-02-22,South
+1285,6402,Depression,Provider_D,1914,2025-03-10,Northeast
+1334,6403,Diabetes,Provider_A,2399,2025-03-28,Northeast
+1064,6404,Hypertension,Provider_D,2253,2025-02-19,West
+1357,6405,Injury,Provider_A,3426,2025-02-17,Northeast
+1099,6406,Asthma,Provider_B,700,2025-02-05,Midwest
+1099,6407,Diabetes,Provider_E,945,2025-01-29,West
+1120,6408,Injury,Provider_C,952,2025-02-05,Midwest
+1311,6409,Diabetes,Provider_B,1842,2025-01-15,Northeast
+1143,6410,Heart Disease,Provider_D,6850,2025-03-12,South
+1345,6411,Cancer,Provider_E,16612,2025-01-09,South
+1302,6412,Diabetes,Provider_A,2878,2025-02-03,South
+1268,6413,COPD,Provider_C,3543,2025-03-28,South
+1012,6414,Injury,Provider_E,1382,2025-03-29,West
+1219,6415,Heart Disease,Provider_A,5391,2025-02-25,West
+1209,6416,Hypertension,Provider_E,1147,2025-03-05,Northeast
+1370,6417,Hypertension,Provider_C,2573,2025-03-10,Northeast
+1230,6418,Hypertension,Provider_D,2480,2025-02-12,South
+1013,6419,Injury,Provider_B,2712,2025-01-10,Northeast
+1128,6420,Diabetes,Provider_C,1609,2025-01-09,West
+1246,6421,Asthma,Provider_A,803,2025-02-02,West
+1127,6422,Diabetes,Provider_B,2116,2025-01-07,West
+1122,6423,Depression,Provider_E,763,2025-01-13,Northeast
+1321,6424,Asthma,Provider_A,1152,2025-01-08,Midwest
+1356,6425,Diabetes,Provider_B,1508,2025-02-26,Midwest
+1029,6426,Hypertension,Provider_D,1462,2025-01-14,Midwest
+1151,6427,CKD,Provider_D,3120,2025-03-21,Midwest
+1386,6428,Asthma,Provider_E,501,2025-02-28,Midwest
+1318,6429,Heart Disease,Provider_C,7780,2025-02-28,Midwest
+1265,6430,Hypertension,Provider_B,2745,2025-01-14,Midwest
+1304,6431,COPD,Provider_B,4646,2025-03-23,South
+1261,6432,Hypertension,Provider_D,1378,2025-03-21,Northeast
+1023,6433,Diabetes,Provider_C,1952,2025-03-07,Northeast
+1334,6434,COPD,Provider_C,2897,2025-01-19,South
+1150,6435,Hypertension,Provider_A,1955,2025-01-08,South
+1122,6436,Asthma,Provider_E,443,2025-02-24,Midwest
+1328,6437,Depression,Provider_A,2110,2025-01-25,West
+1342,6438,Asthma,Provider_D,651,2025-03-16,West
+1154,6439,Asthma,Provider_B,790,2025-02-28,Midwest
+1022,6440,Asthma,Provider_A,951,2025-03-30,South
+1123,6441,Asthma,Provider_C,1316,2025-01-27,Northeast
+1205,6442,Diabetes,Provider_A,1932,2025-01-02,West
+1059,6443,Diabetes,Provider_D,1866,2025-03-22,South
+1300,6444,Depression,Provider_C,1302,2025-01-04,Midwest
+1113,6445,Depression,Provider_B,1510,2025-03-12,West
+1126,6446,Diabetes,Provider_A,1904,2025-02-03,South
+1347,6447,Diabetes,Provider_A,1734,2025-01-27,West
+1157,6448,Asthma,Provider_C,1074,2025-03-26,West
+1320,6449,Depression,Provider_A,1630,2025-01-19,Midwest
+1067,6450,COPD,Provider_B,3357,2025-03-30,Northeast
+1326,6451,Hypertension,Provider_A,2376,2025-03-10,South
+1151,6452,COPD,Provider_C,3831,2025-01-07,South
+1065,6453,Depression,Provider_E,964,2025-01-27,Northeast
+1373,6454,Diabetes,Provider_D,800,2025-01-22,Midwest
+1331,6455,COPD,Provider_C,4391,2025-03-08,Northeast
+1238,6456,Diabetes,Provider_C,1019,2025-03-05,Northeast
+1327,6457,Depression,Provider_E,1286,2025-01-27,Midwest
+1113,6458,Depression,Provider_D,1282,2025-02-20,South
+1194,6459,Heart Disease,Provider_C,7547,2025-03-12,West
+1044,6460,Diabetes,Provider_A,1369,2025-02-26,West
+1022,6461,Asthma,Provider_E,874,2025-02-24,West
+1231,6462,Asthma,Provider_D,779,2025-03-05,West
+1092,6463,Asthma,Provider_C,1168,2025-02-15,Midwest
+1043,6464,Hypertension,Provider_E,2044,2025-02-05,Midwest
+1037,6465,Hypertension,Provider_E,1678,2025-02-12,South
+1101,6466,Cancer,Provider_C,13101,2025-03-29,West
+1310,6467,Injury,Provider_E,1770,2025-01-02,West
+1395,6468,Hypertension,Provider_C,2240,2025-02-21,Northeast
+1007,6469,Asthma,Provider_E,445,2025-02-20,South
+1117,6470,Hypertension,Provider_B,751,2025-01-30,Northeast
+1388,6471,Asthma,Provider_D,847,2025-01-11,West
+1161,6472,CKD,Provider_D,2322,2025-01-27,Northeast
+1016,6473,Hypertension,Provider_E,2241,2025-02-09,South
+1378,6474,Diabetes,Provider_C,1002,2025-01-29,West
+1207,6475,COPD,Provider_E,5388,2025-02-11,West
+1301,6476,Diabetes,Provider_A,3707,2025-01-20,South
+1291,6477,Heart Disease,Provider_E,5313,2025-02-18,Northeast
+1105,6478,Depression,Provider_A,847,2025-01-25,Northeast
+1232,6479,Heart Disease,Provider_C,6211,2025-01-22,Midwest
+1054,6480,Cancer,Provider_B,11442,2025-03-30,Midwest
+1102,6481,Diabetes,Provider_D,1715,2025-01-27,West
+1120,6482,Hypertension,Provider_E,2478,2025-02-28,Midwest
+1088,6483,Hypertension,Provider_D,2056,2025-01-21,Northeast
+1057,6484,Diabetes,Provider_D,805,2025-01-09,Northeast
+1106,6485,Diabetes,Provider_B,2633,2025-02-25,West
+1364,6486,Cancer,Provider_B,13387,2025-03-17,West
+1235,6487,Hypertension,Provider_A,2711,2025-02-27,South
+1033,6488,CKD,Provider_E,3759,2025-03-09,South
+1252,6489,Asthma,Provider_E,1242,2025-01-12,Midwest
+1148,6490,Heart Disease,Provider_D,7462,2025-03-31,West
+1201,6491,Heart Disease,Provider_B,3778,2025-02-01,Northeast
+1092,6492,Depression,Provider_D,1415,2025-02-19,Northeast
+1292,6493,Diabetes,Provider_A,1597,2025-01-21,South
+1141,6494,Depression,Provider_E,1735,2025-03-27,West
+1370,6495,Depression,Provider_D,889,2025-03-12,Northeast
+1063,6496,Injury,Provider_A,2273,2025-03-06,Midwest
+1231,6497,Diabetes,Provider_B,1269,2025-03-01,Midwest
+1014,6498,Diabetes,Provider_D,1770,2025-02-13,Northeast
+1204,6499,Diabetes,Provider_C,619,2025-01-18,Midwest
+1168,6500,Cancer,Provider_D,15440,2025-03-01,Northeast
+1125,6501,Cancer,Provider_D,13572,2025-03-02,South
+1143,6502,CKD,Provider_B,5308,2025-03-19,Midwest
+1274,6503,COPD,Provider_B,5091,2025-03-27,Midwest
+1391,6504,Diabetes,Provider_C,1536,2025-02-26,South
+1018,6505,Depression,Provider_E,1417,2025-02-26,South
+1357,6506,Diabetes,Provider_E,1562,2025-02-19,Midwest
+1307,6507,Diabetes,Provider_D,1195,2025-02-01,South
+1192,6508,Depression,Provider_B,138,2025-01-03,Midwest
+1173,6509,CKD,Provider_A,6207,2025-01-13,South
+1341,6510,Diabetes,Provider_B,700,2025-02-23,Midwest
+1166,6511,Heart Disease,Provider_B,5783,2025-03-11,South
+1203,6512,Depression,Provider_A,1478,2025-01-28,South
+1008,6513,Asthma,Provider_C,1063,2025-02-19,Midwest
+1109,6514,Asthma,Provider_A,835,2025-03-25,West
+1112,6515,Asthma,Provider_E,836,2025-01-14,Northeast
+1365,6516,Heart Disease,Provider_E,7963,2025-02-02,South
+1324,6517,Cancer,Provider_B,10966,2025-01-23,West
+1326,6518,COPD,Provider_C,3662,2025-01-09,Northeast
+1300,6519,Asthma,Provider_E,1253,2025-03-06,South
+1301,6520,Cancer,Provider_A,7240,2025-01-03,South
+1159,6521,Hypertension,Provider_D,946,2025-03-21,South
+1041,6522,Diabetes,Provider_C,1972,2025-02-07,Northeast
+1329,6523,Diabetes,Provider_E,2356,2025-02-12,Northeast
+1069,6524,Hypertension,Provider_A,2183,2025-03-24,Northeast
+1118,6525,CKD,Provider_C,2653,2025-02-01,West
+1106,6526,Heart Disease,Provider_B,7269,2025-03-19,South
+1094,6527,Asthma,Provider_A,638,2025-03-04,Midwest
+1036,6528,Injury,Provider_A,2548,2025-01-27,South
+1282,6529,CKD,Provider_B,5025,2025-03-06,South
+1041,6530,Asthma,Provider_D,860,2025-01-22,West
+1091,6531,Heart Disease,Provider_C,4893,2025-03-15,West
+1230,6532,Injury,Provider_B,4079,2025-03-03,West
+1204,6533,Hypertension,Provider_D,2575,2025-02-24,Northeast
+1259,6534,Heart Disease,Provider_D,7458,2025-03-03,South
+1043,6535,COPD,Provider_C,4646,2025-03-12,South
+1373,6536,Diabetes,Provider_D,1242,2025-02-09,Northeast
+1311,6537,Asthma,Provider_C,983,2025-03-02,South
+1101,6538,Diabetes,Provider_B,2426,2025-01-02,Midwest
+1192,6539,Asthma,Provider_D,528,2025-02-17,Northeast
+1197,6540,Asthma,Provider_E,1603,2025-02-22,Midwest
+1064,6541,Hypertension,Provider_E,559,2025-01-25,South
+1391,6542,Asthma,Provider_C,791,2025-03-07,West
+1189,6543,Cancer,Provider_D,7880,2025-02-01,Northeast
+1125,6544,Asthma,Provider_C,814,2025-03-31,Midwest
+1310,6545,Asthma,Provider_B,753,2025-02-01,West
+1309,6546,Heart Disease,Provider_B,6283,2025-01-15,Midwest
+1197,6547,Hypertension,Provider_E,944,2025-03-08,Midwest
+1097,6548,Depression,Provider_B,1031,2025-02-02,Northeast
+1273,6549,Heart Disease,Provider_D,4348,2025-02-22,West
+1386,6550,Depression,Provider_A,558,2025-03-23,Midwest
+1074,6551,Hypertension,Provider_B,1327,2025-03-31,Northeast
+1158,6552,Diabetes,Provider_B,2648,2025-01-01,Northeast
+1214,6553,Heart Disease,Provider_C,7478,2025-01-22,Northeast
+1091,6554,Hypertension,Provider_B,2405,2025-03-04,South
+1231,6555,Heart Disease,Provider_B,9324,2025-01-26,South
+1031,6556,COPD,Provider_B,2030,2025-02-22,West
+1056,6557,Depression,Provider_B,1521,2025-02-07,Midwest
+1044,6558,Hypertension,Provider_C,2231,2025-02-13,Midwest
+1249,6559,Cancer,Provider_A,12406,2025-01-08,Midwest
+1137,6560,COPD,Provider_A,5014,2025-01-13,Midwest
+1193,6561,Heart Disease,Provider_C,8578,2025-03-02,Northeast
+1388,6562,Hypertension,Provider_D,1571,2025-02-17,West
+1162,6563,CKD,Provider_C,3499,2025-02-18,Northeast
+1313,6564,Diabetes,Provider_C,3013,2025-01-13,West
+1206,6565,COPD,Provider_B,4547,2025-03-19,Midwest
+1063,6566,Depression,Provider_C,618,2025-02-17,South
+1244,6567,Asthma,Provider_B,1035,2025-03-23,Midwest
+1165,6568,Diabetes,Provider_C,1608,2025-02-11,Midwest
+1249,6569,Asthma,Provider_E,703,2025-02-14,Midwest
+1220,6570,Depression,Provider_D,1128,2025-02-19,Midwest
+1074,6571,Depression,Provider_E,1453,2025-01-17,Midwest
+1255,6572,COPD,Provider_C,6877,2025-01-22,Northeast
+1247,6573,Cancer,Provider_B,7472,2025-01-28,South
+1088,6574,COPD,Provider_A,4792,2025-02-25,Midwest
+1168,6575,Depression,Provider_C,1195,2025-02-02,South
+1341,6576,Asthma,Provider_A,666,2025-03-10,South
+1355,6577,Hypertension,Provider_B,1280,2025-03-24,Midwest
+1176,6578,Hypertension,Provider_D,1849,2025-01-30,Northeast
+1045,6579,Diabetes,Provider_C,2093,2025-01-15,South
+1294,6580,Hypertension,Provider_C,1757,2025-03-15,Northeast
+1303,6581,Heart Disease,Provider_D,4710,2025-02-10,Northeast
+1395,6582,Hypertension,Provider_B,1209,2025-01-14,South
+1236,6583,Hypertension,Provider_C,2256,2025-03-05,South
+1349,6584,Asthma,Provider_E,889,2025-01-19,West
+1360,6585,Diabetes,Provider_C,633,2025-03-06,West
+1353,6586,Diabetes,Provider_E,2132,2025-03-22,Northeast
+1361,6587,Injury,Provider_A,1376,2025-01-20,West
+1367,6588,Diabetes,Provider_B,2401,2025-01-23,Midwest
+1154,6589,Injury,Provider_B,1189,2025-03-12,Midwest
+1201,6590,Hypertension,Provider_D,1230,2025-02-20,West
+1145,6591,Hypertension,Provider_B,2264,2025-01-13,Northeast
+1068,6592,Hypertension,Provider_E,1453,2025-02-08,Midwest
+1071,6593,Asthma,Provider_D,947,2025-01-19,West
+1108,6594,Diabetes,Provider_B,1681,2025-02-16,Midwest
+1348,6595,COPD,Provider_B,2946,2025-02-24,Northeast
+1348,6596,CKD,Provider_A,5245,2025-02-15,Midwest
+1027,6597,Diabetes,Provider_E,1738,2025-03-17,West
+1223,6598,Injury,Provider_D,2790,2025-01-05,South
+1155,6599,Cancer,Provider_B,14047,2025-03-30,Northeast
+1344,6600,Heart Disease,Provider_D,4903,2025-02-05,Northeast
+1006,6601,Diabetes,Provider_A,1318,2025-03-04,Midwest
+1329,6602,Cancer,Provider_E,4419,2025-01-03,South
+1246,6603,Hypertension,Provider_A,879,2025-02-19,South
+1248,6604,Injury,Provider_D,2701,2025-03-15,West
+1366,6605,Depression,Provider_E,1451,2025-02-21,South
+1359,6606,Diabetes,Provider_E,1010,2025-01-09,Northeast
+1366,6607,CKD,Provider_A,4311,2025-03-26,South
+1061,6608,Diabetes,Provider_E,785,2025-01-01,South
+1063,6609,Diabetes,Provider_E,1436,2025-03-25,South
+1083,6610,Diabetes,Provider_C,2507,2025-01-11,Midwest
+1187,6611,Injury,Provider_B,2080,2025-03-26,Northeast
+1001,6612,Hypertension,Provider_A,1478,2025-03-26,West
+1252,6613,Cancer,Provider_E,11649,2025-03-19,West
+1276,6614,Asthma,Provider_A,1061,2025-01-31,Midwest
+1111,6615,Injury,Provider_E,2301,2025-03-17,South
+1184,6616,Hypertension,Provider_E,1356,2025-01-10,Northeast
+1333,6617,Depression,Provider_D,1104,2025-01-11,Northeast
+1131,6618,Cancer,Provider_B,10368,2025-01-10,South
+1325,6619,Cancer,Provider_B,10271,2025-03-14,West
+1337,6620,Heart Disease,Provider_E,6568,2025-02-23,South
+1223,6621,Hypertension,Provider_E,1328,2025-01-10,South
+1139,6622,Diabetes,Provider_A,1676,2025-01-09,Northeast
+1171,6623,COPD,Provider_B,4954,2025-02-05,South
+1006,6624,Diabetes,Provider_B,1862,2025-01-14,Northeast
+1270,6625,COPD,Provider_C,3896,2025-01-13,Northeast
+1271,6626,Hypertension,Provider_E,1763,2025-03-12,West
+1025,6627,Diabetes,Provider_D,2071,2025-02-14,South
+1380,6628,Cancer,Provider_E,10056,2025-03-03,Northeast
+1352,6629,Asthma,Provider_B,772,2025-01-19,South
+1194,6630,Heart Disease,Provider_C,8321,2025-03-23,Midwest
+1128,6631,Cancer,Provider_D,11249,2025-01-24,Northeast
+1225,6632,Injury,Provider_D,3127,2025-02-05,West
+1368,6633,Depression,Provider_B,1057,2025-03-23,West
+1045,6634,Depression,Provider_D,1094,2025-01-12,West
+1123,6635,Depression,Provider_B,1080,2025-01-11,Midwest
+1381,6636,Hypertension,Provider_D,1183,2025-02-24,Midwest
+1070,6637,Asthma,Provider_E,275,2025-02-21,Midwest
+1008,6638,Heart Disease,Provider_A,4651,2025-03-31,Northeast
+1379,6639,Cancer,Provider_E,11409,2025-03-19,Midwest
+1230,6640,Injury,Provider_E,3562,2025-01-23,South
+1264,6641,Hypertension,Provider_A,2321,2025-03-05,Northeast
+1195,6642,Diabetes,Provider_A,1801,2025-03-28,West
+1393,6643,Depression,Provider_C,1697,2025-03-03,West
+1151,6644,Hypertension,Provider_A,3022,2025-01-28,Northeast
+1330,6645,Asthma,Provider_A,579,2025-03-21,Northeast
+1250,6646,Diabetes,Provider_A,1714,2025-02-12,Northeast
+1180,6647,Depression,Provider_B,1381,2025-02-15,Northeast
+1005,6648,Diabetes,Provider_D,537,2025-01-11,South
+1211,6649,Diabetes,Provider_D,1566,2025-01-20,Midwest
+1394,6650,Heart Disease,Provider_B,4994,2025-02-20,Northeast
+1094,6651,Heart Disease,Provider_C,7014,2025-02-26,Midwest
+1337,6652,CKD,Provider_B,4497,2025-02-15,South
+1364,6653,Diabetes,Provider_B,1735,2025-01-06,West
+1069,6654,Hypertension,Provider_C,1065,2025-01-21,Midwest
+1341,6655,Injury,Provider_A,516,2025-03-04,Northeast
+1282,6656,Asthma,Provider_B,219,2025-02-21,West
+1200,6657,Diabetes,Provider_A,1784,2025-01-17,Midwest
+1080,6658,Hypertension,Provider_A,1560,2025-01-07,South
+1306,6659,COPD,Provider_D,3511,2025-02-07,Northeast
+1145,6660,Asthma,Provider_D,1106,2025-03-21,South
+1128,6661,Hypertension,Provider_A,2387,2025-03-31,West
+1127,6662,Cancer,Provider_D,10522,2025-03-02,South
+1359,6663,COPD,Provider_E,2394,2025-01-25,South
+1303,6664,Heart Disease,Provider_B,6282,2025-01-16,South
+1099,6665,Depression,Provider_D,1282,2025-03-20,Midwest
+1103,6666,Diabetes,Provider_A,880,2025-02-22,Northeast
+1119,6667,Hypertension,Provider_D,1654,2025-01-08,Northeast
+1262,6668,Asthma,Provider_A,870,2025-01-15,West
+1180,6669,Cancer,Provider_B,14416,2025-01-07,West
+1094,6670,Diabetes,Provider_A,1692,2025-01-28,West
+1311,6671,Diabetes,Provider_B,2274,2025-03-04,West
+1187,6672,Hypertension,Provider_A,2557,2025-03-27,Midwest
+1067,6673,Hypertension,Provider_C,1865,2025-01-31,West
+1333,6674,Hypertension,Provider_E,2040,2025-01-12,Northeast
+1381,6675,Heart Disease,Provider_A,5483,2025-01-25,South
+1361,6676,Asthma,Provider_A,713,2025-03-11,Midwest
+1243,6677,Injury,Provider_B,1739,2025-01-06,South
+1066,6678,Diabetes,Provider_E,3058,2025-03-13,West
+1230,6679,Heart Disease,Provider_A,5504,2025-01-09,Northeast
+1248,6680,Asthma,Provider_E,523,2025-01-22,Midwest
+1067,6681,Hypertension,Provider_E,1259,2025-03-30,Midwest
+1098,6682,COPD,Provider_D,3089,2025-03-29,Northeast
+1039,6683,Diabetes,Provider_E,1654,2025-03-13,Northeast
+1400,6684,Hypertension,Provider_E,1942,2025-01-27,West
+1112,6685,Heart Disease,Provider_A,6810,2025-03-06,Northeast
+1363,6686,COPD,Provider_C,4227,2025-01-29,West
+1061,6687,Diabetes,Provider_A,2254,2025-02-07,South
+1021,6688,Heart Disease,Provider_C,6341,2025-02-04,South
+1128,6689,Injury,Provider_B,2014,2025-01-01,Midwest
+1333,6690,Hypertension,Provider_E,2612,2025-02-11,West
+1282,6691,Hypertension,Provider_B,2268,2025-03-20,Northeast
+1151,6692,Hypertension,Provider_A,2098,2025-02-15,Midwest
+1091,6693,Hypertension,Provider_A,3326,2025-03-30,Midwest
+1196,6694,Depression,Provider_C,1258,2025-02-26,South
+1298,6695,Heart Disease,Provider_D,7166,2025-02-27,South
+1119,6696,COPD,Provider_D,4934,2025-01-19,West
+1093,6697,Asthma,Provider_B,823,2025-03-14,South
+1252,6698,Depression,Provider_B,892,2025-01-03,West
+1202,6699,Cancer,Provider_B,17801,2025-01-19,Midwest
+1037,6700,Asthma,Provider_D,873,2025-01-13,Northeast
+1385,6701,CKD,Provider_E,3856,2025-02-18,Midwest
+1197,6702,Diabetes,Provider_A,1802,2025-01-17,Midwest
+1074,6703,Depression,Provider_E,1367,2025-01-02,Midwest
+1055,6704,Heart Disease,Provider_C,7623,2025-01-26,Midwest
+1228,6705,CKD,Provider_C,6055,2025-03-03,West
+1080,6706,Hypertension,Provider_E,1680,2025-03-22,West
+1023,6707,Diabetes,Provider_C,1766,2025-03-07,Midwest
+1213,6708,Diabetes,Provider_B,1496,2025-01-30,Midwest
+1336,6709,Hypertension,Provider_D,1949,2025-03-04,Midwest
+1087,6710,Injury,Provider_B,1509,2025-02-06,Midwest
+1061,6711,Hypertension,Provider_A,2448,2025-03-19,Midwest
+1078,6712,Diabetes,Provider_E,2063,2025-03-18,West
+1342,6713,Cancer,Provider_E,14868,2025-02-14,West
+1054,6714,Hypertension,Provider_D,2152,2025-02-03,West
+1040,6715,COPD,Provider_B,2744,2025-02-10,South
+1076,6716,Hypertension,Provider_D,458,2025-01-15,Midwest
+1143,6717,Diabetes,Provider_C,1085,2025-01-24,South
+1393,6718,Hypertension,Provider_C,199,2025-02-24,Northeast
+1309,6719,COPD,Provider_C,4878,2025-03-25,South
+1126,6720,Hypertension,Provider_E,1076,2025-03-10,Northeast
+1118,6721,Hypertension,Provider_E,1644,2025-03-09,Northeast
+1296,6722,COPD,Provider_B,3977,2025-01-31,Midwest
+1009,6723,Hypertension,Provider_D,2108,2025-01-15,South
+1031,6724,Depression,Provider_C,463,2025-02-07,South
+1283,6725,Injury,Provider_D,2574,2025-01-27,South
+1115,6726,Diabetes,Provider_B,1633,2025-03-31,Midwest
+1014,6727,Cancer,Provider_D,9200,2025-01-07,West
+1360,6728,Diabetes,Provider_E,2433,2025-03-03,Midwest
+1016,6729,Diabetes,Provider_B,765,2025-02-01,Midwest
+1040,6730,Diabetes,Provider_D,1476,2025-01-24,South
+1271,6731,Cancer,Provider_C,12311,2025-02-22,Northeast
+1370,6732,Hypertension,Provider_A,2490,2025-01-15,West
+1017,6733,Heart Disease,Provider_B,8570,2025-01-02,South
+1203,6734,CKD,Provider_D,2613,2025-03-15,West
+1217,6735,Depression,Provider_C,1192,2025-03-08,Midwest
+1194,6736,Injury,Provider_B,1787,2025-02-21,South
+1095,6737,CKD,Provider_E,3926,2025-03-30,Midwest
+1240,6738,Asthma,Provider_D,1172,2025-01-22,Northeast
+1218,6739,Diabetes,Provider_A,1994,2025-01-10,Midwest
+1186,6740,Heart Disease,Provider_C,5623,2025-01-31,Midwest
+1034,6741,Diabetes,Provider_A,2534,2025-01-25,West
+1283,6742,Diabetes,Provider_A,2470,2025-02-04,South
+1023,6743,Heart Disease,Provider_D,6992,2025-01-07,Midwest
+1162,6744,Diabetes,Provider_C,1815,2025-02-15,Midwest
+1257,6745,Diabetes,Provider_D,285,2025-01-17,West
+1360,6746,Cancer,Provider_C,16385,2025-03-06,Northeast
+1077,6747,Diabetes,Provider_D,2445,2025-03-17,Northeast
+1020,6748,Hypertension,Provider_B,1999,2025-01-11,Northeast
+1368,6749,Hypertension,Provider_B,1624,2025-01-21,South
+1257,6750,Asthma,Provider_E,960,2025-02-27,West
+1185,6751,Heart Disease,Provider_D,4668,2025-03-29,Midwest
+1199,6752,Hypertension,Provider_E,100,2025-01-20,Midwest
+1050,6753,CKD,Provider_B,2922,2025-03-12,West
+1045,6754,Asthma,Provider_D,1062,2025-01-22,West
+1144,6755,Heart Disease,Provider_C,5641,2025-01-10,Midwest
+1092,6756,Cancer,Provider_D,17045,2025-03-02,West
+1227,6757,Heart Disease,Provider_B,5656,2025-03-14,Midwest
+1250,6758,Diabetes,Provider_C,2633,2025-02-22,Northeast
+1067,6759,Asthma,Provider_E,376,2025-02-17,West
+1043,6760,Cancer,Provider_E,18628,2025-02-03,Northeast
+1022,6761,Heart Disease,Provider_A,2784,2025-03-31,South
+1288,6762,Diabetes,Provider_A,2130,2025-02-18,West
+1038,6763,Hypertension,Provider_D,2307,2025-02-14,Midwest
+1239,6764,Asthma,Provider_E,1317,2025-01-14,Northeast
+1204,6765,COPD,Provider_B,5499,2025-02-12,Northeast
+1034,6766,Hypertension,Provider_E,1598,2025-01-28,Northeast
+1143,6767,Asthma,Provider_E,574,2025-03-02,South
+1075,6768,Heart Disease,Provider_C,6081,2025-03-18,Midwest
+1186,6769,COPD,Provider_D,4074,2025-01-07,South
+1109,6770,Depression,Provider_D,1090,2025-02-02,West
+1036,6771,Hypertension,Provider_A,1611,2025-02-27,West
+1215,6772,Heart Disease,Provider_C,8700,2025-01-07,South
+1176,6773,Injury,Provider_C,3145,2025-01-26,South
+1179,6774,Depression,Provider_D,1111,2025-03-10,Northeast
+1357,6775,Asthma,Provider_E,735,2025-01-02,Northeast
+1288,6776,COPD,Provider_E,4230,2025-01-10,South
+1075,6777,Hypertension,Provider_C,1022,2025-01-20,Midwest
+1235,6778,Depression,Provider_D,1356,2025-01-15,West
+1135,6779,Heart Disease,Provider_A,3832,2025-01-17,Northeast
+1325,6780,Asthma,Provider_E,1063,2025-01-05,Midwest
+1216,6781,Cancer,Provider_B,20179,2025-01-28,Northeast
+1179,6782,Diabetes,Provider_B,1842,2025-02-17,Midwest
+1158,6783,Asthma,Provider_A,850,2025-03-25,Northeast
+1234,6784,Asthma,Provider_C,175,2025-03-11,West
+1172,6785,Diabetes,Provider_B,2528,2025-02-24,Northeast
+1192,6786,Diabetes,Provider_E,1347,2025-03-11,South
+1338,6787,Cancer,Provider_D,12963,2025-03-31,West
+1318,6788,Depression,Provider_A,1261,2025-01-14,Midwest
+1211,6789,Diabetes,Provider_E,1858,2025-03-23,Midwest
+1228,6790,Asthma,Provider_A,1023,2025-02-23,West
+1283,6791,Hypertension,Provider_B,2809,2025-01-16,Northeast
+1180,6792,Injury,Provider_D,1823,2025-03-24,Northeast
+1004,6793,Depression,Provider_B,569,2025-02-04,West
+1338,6794,Hypertension,Provider_D,2302,2025-01-01,South
+1008,6795,Diabetes,Provider_C,1435,2025-02-12,West
+1088,6796,Injury,Provider_D,2716,2025-03-13,South
+1330,6797,Hypertension,Provider_A,1734,2025-01-17,Northeast
+1326,6798,Hypertension,Provider_B,1160,2025-02-10,Northeast
+1051,6799,Cancer,Provider_B,11651,2025-03-22,Midwest
+1296,6800,COPD,Provider_C,4652,2025-02-11,South
+1224,6801,Diabetes,Provider_E,2054,2025-01-04,South
+1317,6802,Cancer,Provider_A,11923,2025-01-04,Northeast
+1233,6803,Heart Disease,Provider_C,5207,2025-01-31,South
+1335,6804,Depression,Provider_C,1546,2025-03-10,South
+1194,6805,COPD,Provider_A,2871,2025-01-11,West
+1074,6806,Heart Disease,Provider_E,4046,2025-01-15,Midwest
+1055,6807,Diabetes,Provider_C,2005,2025-01-12,South
+1040,6808,Asthma,Provider_C,1331,2025-02-20,South
+1212,6809,Diabetes,Provider_A,2431,2025-03-29,South
+1215,6810,Hypertension,Provider_C,1836,2025-01-21,Northeast
+1092,6811,Heart Disease,Provider_E,6193,2025-01-16,Midwest
+1176,6812,Injury,Provider_D,1592,2025-01-21,Midwest
+1063,6813,Diabetes,Provider_A,1737,2025-03-08,Midwest
+1263,6814,COPD,Provider_B,4736,2025-01-15,West
+1071,6815,Diabetes,Provider_B,1712,2025-02-05,West
+1247,6816,Diabetes,Provider_A,1410,2025-03-12,West
+1254,6817,Asthma,Provider_D,625,2025-02-02,South
+1089,6818,Diabetes,Provider_C,914,2025-01-14,Northeast
+1160,6819,Diabetes,Provider_B,1286,2025-02-25,Northeast
+1229,6820,Asthma,Provider_C,1130,2025-03-21,West
+1103,6821,Heart Disease,Provider_C,6922,2025-02-27,Midwest
+1086,6822,Depression,Provider_E,740,2025-03-17,West
+1331,6823,Injury,Provider_E,2784,2025-02-20,West
+1016,6824,Diabetes,Provider_C,1654,2025-01-24,Northeast
+1337,6825,Hypertension,Provider_B,1981,2025-01-16,West
+1005,6826,Hypertension,Provider_A,756,2025-01-28,West
+1120,6827,Heart Disease,Provider_D,6576,2025-03-19,West
+1109,6828,Heart Disease,Provider_A,8568,2025-03-19,West
+1344,6829,Diabetes,Provider_D,1439,2025-02-10,Northeast
+1164,6830,Diabetes,Provider_A,2259,2025-03-05,Northeast
+1062,6831,Diabetes,Provider_B,1939,2025-03-17,West
+1197,6832,Hypertension,Provider_A,1068,2025-01-03,West
+1003,6833,Depression,Provider_C,581,2025-02-21,South
+1019,6834,Depression,Provider_E,1106,2025-02-13,Midwest
+1049,6835,CKD,Provider_D,4140,2025-02-05,West
+1163,6836,COPD,Provider_D,4715,2025-03-13,Midwest
+1025,6837,Hypertension,Provider_D,1108,2025-03-24,Northeast
+1063,6838,CKD,Provider_E,4864,2025-01-04,Midwest
+1072,6839,Diabetes,Provider_C,2906,2025-01-29,Northeast
+1088,6840,Diabetes,Provider_C,2114,2025-03-30,Midwest
+1023,6841,Diabetes,Provider_C,1456,2025-02-03,Midwest
+1169,6842,Cancer,Provider_D,12783,2025-03-31,West
+1236,6843,Diabetes,Provider_C,2086,2025-03-16,South
+1212,6844,Heart Disease,Provider_A,4275,2025-03-15,South
+1144,6845,Hypertension,Provider_D,1896,2025-01-12,South
+1136,6846,COPD,Provider_A,4957,2025-03-13,West
+1332,6847,COPD,Provider_B,3731,2025-01-10,Midwest
+1254,6848,Diabetes,Provider_A,1961,2025-03-01,South
+1054,6849,Hypertension,Provider_E,1448,2025-02-09,West
+1363,6850,Asthma,Provider_B,955,2025-01-17,Midwest
+1232,6851,Depression,Provider_E,1573,2025-02-21,South
+1097,6852,Diabetes,Provider_D,1374,2025-03-29,South
+1332,6853,Diabetes,Provider_D,2934,2025-01-15,Midwest
+1124,6854,Diabetes,Provider_D,2669,2025-02-04,South
+1232,6855,Hypertension,Provider_A,1957,2025-02-15,Midwest
+1221,6856,Diabetes,Provider_D,1474,2025-03-07,Northeast
+1190,6857,Diabetes,Provider_D,2359,2025-01-25,Northeast
+1151,6858,Diabetes,Provider_B,1233,2025-03-09,West
+1056,6859,Cancer,Provider_B,9732,2025-01-29,Midwest
+1059,6860,Diabetes,Provider_A,2053,2025-01-31,West
+1116,6861,Depression,Provider_D,1274,2025-02-20,Northeast
+1052,6862,Diabetes,Provider_C,1992,2025-01-27,Northeast
+1327,6863,Hypertension,Provider_E,2156,2025-01-01,West
+1049,6864,Diabetes,Provider_E,2350,2025-02-09,Northeast
+1088,6865,Hypertension,Provider_A,1067,2025-01-24,South
+1171,6866,Depression,Provider_B,843,2025-03-27,Midwest
+1091,6867,Injury,Provider_A,2314,2025-03-28,South
+1390,6868,Depression,Provider_E,798,2025-03-02,West
+1127,6869,Asthma,Provider_A,726,2025-03-14,Midwest
+1349,6870,Injury,Provider_B,2258,2025-01-19,South
+1377,6871,Hypertension,Provider_D,1528,2025-03-11,West
+1132,6872,Cancer,Provider_C,14787,2025-02-28,West
+1364,6873,Hypertension,Provider_E,1847,2025-01-15,Northeast
+1139,6874,Cancer,Provider_A,14726,2025-02-22,South
+1073,6875,Hypertension,Provider_A,1108,2025-03-15,South
+1380,6876,Cancer,Provider_D,11930,2025-01-27,West
+1194,6877,Heart Disease,Provider_C,5015,2025-03-09,Northeast
+1090,6878,Hypertension,Provider_C,574,2025-02-20,West
+1142,6879,Hypertension,Provider_A,1031,2025-03-20,West
+1063,6880,Asthma,Provider_D,929,2025-02-06,West
+1351,6881,Diabetes,Provider_B,1849,2025-03-21,West
+1286,6882,Cancer,Provider_C,14303,2025-02-06,Northeast
+1233,6883,Diabetes,Provider_C,1998,2025-01-07,Midwest
+1251,6884,Hypertension,Provider_D,1896,2025-03-26,West
+1071,6885,Hypertension,Provider_C,1634,2025-01-12,South
+1366,6886,Hypertension,Provider_B,2233,2025-03-16,Northeast
+1017,6887,Asthma,Provider_C,777,2025-03-28,South
+1327,6888,Hypertension,Provider_D,2509,2025-02-03,Midwest
+1089,6889,Heart Disease,Provider_C,5027,2025-03-29,South
+1394,6890,Diabetes,Provider_B,1959,2025-03-12,Northeast
+1153,6891,Heart Disease,Provider_D,7215,2025-02-18,South
+1224,6892,Diabetes,Provider_E,1257,2025-03-30,Northeast
+1365,6893,Hypertension,Provider_C,3093,2025-03-01,Northeast
+1216,6894,Injury,Provider_D,3546,2025-03-13,Midwest
+1046,6895,COPD,Provider_E,4838,2025-02-01,West
+1298,6896,Asthma,Provider_B,910,2025-01-07,West
+1207,6897,Cancer,Provider_D,9005,2025-01-07,Northeast
+1044,6898,Diabetes,Provider_A,2206,2025-03-18,West
+1247,6899,Cancer,Provider_A,13428,2025-03-16,Midwest
+1346,6900,Asthma,Provider_A,1204,2025-03-08,South
+1254,6901,Diabetes,Provider_B,2575,2025-03-22,West
+1160,6902,Cancer,Provider_A,11435,2025-03-21,Northeast
+1001,6903,Diabetes,Provider_A,1526,2025-02-01,Midwest
+1105,6904,Diabetes,Provider_A,2087,2025-02-20,Northeast
+1208,6905,Asthma,Provider_B,952,2025-03-11,South
+1134,6906,CKD,Provider_D,4652,2025-02-25,Midwest
+1073,6907,CKD,Provider_B,4699,2025-03-07,South
+1380,6908,Cancer,Provider_B,10891,2025-03-03,Northeast
+1302,6909,Asthma,Provider_C,1331,2025-02-19,Northeast
+1358,6910,COPD,Provider_D,5084,2025-02-24,Northeast
+1062,6911,Heart Disease,Provider_A,6982,2025-01-05,West
+1331,6912,Heart Disease,Provider_E,7176,2025-01-06,Northeast
+1072,6913,Asthma,Provider_D,746,2025-01-02,West
+1082,6914,Hypertension,Provider_E,2399,2025-02-14,South
+1263,6915,Diabetes,Provider_B,1379,2025-03-25,West
+1369,6916,Heart Disease,Provider_D,6479,2025-02-05,South
+1202,6917,Diabetes,Provider_D,941,2025-03-02,Northeast
+1311,6918,Heart Disease,Provider_E,5355,2025-01-17,West
+1298,6919,Hypertension,Provider_E,1042,2025-01-09,Northeast
+1024,6920,Diabetes,Provider_B,1441,2025-01-13,South
+1348,6921,Asthma,Provider_B,595,2025-01-14,South
+1090,6922,COPD,Provider_D,5343,2025-01-09,Northeast
+1020,6923,CKD,Provider_A,4845,2025-02-17,Northeast
+1311,6924,Heart Disease,Provider_A,7278,2025-02-11,South
+1069,6925,Injury,Provider_E,2747,2025-01-26,South
+1130,6926,Asthma,Provider_C,884,2025-01-26,South
+1271,6927,CKD,Provider_B,3221,2025-03-16,Midwest
+1013,6928,Heart Disease,Provider_A,7168,2025-01-05,South
+1185,6929,COPD,Provider_E,2139,2025-02-13,Midwest
+1095,6930,Cancer,Provider_E,13930,2025-01-25,Northeast
+1243,6931,Asthma,Provider_C,561,2025-01-09,South
+1225,6932,Asthma,Provider_D,1362,2025-03-14,Midwest
+1153,6933,Diabetes,Provider_D,2294,2025-01-07,South
+1308,6934,Heart Disease,Provider_A,7007,2025-02-07,South
+1361,6935,Hypertension,Provider_B,1585,2025-01-10,West
+1274,6936,Heart Disease,Provider_E,4615,2025-02-21,West
+1057,6937,Heart Disease,Provider_C,4721,2025-01-05,Midwest
+1174,6938,Asthma,Provider_B,1141,2025-01-08,West
+1376,6939,Hypertension,Provider_A,2379,2025-03-05,South
+1038,6940,CKD,Provider_E,7415,2025-02-14,Midwest
+1307,6941,COPD,Provider_A,4151,2025-01-17,Northeast
+1139,6942,COPD,Provider_A,2762,2025-03-05,Midwest
+1221,6943,Asthma,Provider_B,879,2025-01-08,Midwest
+1014,6944,COPD,Provider_B,4407,2025-03-29,Northeast
+1247,6945,Diabetes,Provider_D,1695,2025-02-25,South
+1360,6946,Asthma,Provider_B,1205,2025-02-26,Midwest
+1189,6947,Hypertension,Provider_C,2360,2025-01-08,Northeast
+1122,6948,Hypertension,Provider_E,943,2025-01-30,Midwest
+1275,6949,Heart Disease,Provider_A,7302,2025-01-08,South
+1040,6950,Diabetes,Provider_D,2335,2025-02-06,South
+1336,6951,Depression,Provider_C,1300,2025-03-19,South
+1204,6952,Asthma,Provider_A,899,2025-01-10,Midwest
+1254,6953,Cancer,Provider_C,15757,2025-02-26,South
+1366,6954,Hypertension,Provider_C,1846,2025-03-25,West
+1164,6955,Cancer,Provider_E,18338,2025-01-07,Midwest
+1178,6956,Depression,Provider_E,1977,2025-02-05,Northeast
+1267,6957,Hypertension,Provider_E,2426,2025-01-16,South
+1191,6958,COPD,Provider_B,3945,2025-01-31,Midwest
+1233,6959,Injury,Provider_A,1101,2025-01-05,Northeast
+1139,6960,Hypertension,Provider_D,2896,2025-01-11,West
+1197,6961,Asthma,Provider_D,1115,2025-02-26,Northeast
+1023,6962,Hypertension,Provider_D,1621,2025-03-26,South
+1157,6963,Diabetes,Provider_C,1882,2025-03-19,Midwest
+1387,6964,Depression,Provider_C,793,2025-01-04,South
+1223,6965,Depression,Provider_A,1832,2025-03-12,Midwest
+1199,6966,Injury,Provider_C,1269,2025-02-24,Northeast
+1266,6967,Hypertension,Provider_D,1457,2025-01-31,Northeast
+1068,6968,Depression,Provider_C,1887,2025-01-11,West
+1152,6969,Hypertension,Provider_D,1792,2025-03-20,Midwest
+1141,6970,Hypertension,Provider_C,1491,2025-01-16,Midwest
+1136,6971,CKD,Provider_D,6152,2025-01-03,Northeast
+1226,6972,Diabetes,Provider_A,1303,2025-03-03,West
+1210,6973,Diabetes,Provider_A,1217,2025-03-20,West
+1283,6974,Hypertension,Provider_A,1746,2025-01-24,Northeast
+1133,6975,Depression,Provider_B,1902,2025-03-22,South
+1090,6976,Diabetes,Provider_E,1926,2025-01-30,Midwest
+1351,6977,Asthma,Provider_D,955,2025-01-06,West
+1284,6978,Cancer,Provider_A,17762,2025-02-02,West
+1181,6979,Heart Disease,Provider_A,6292,2025-02-14,South
+1056,6980,Diabetes,Provider_D,2158,2025-03-07,Midwest
+1293,6981,Hypertension,Provider_D,1989,2025-03-24,Midwest
+1219,6982,Depression,Provider_B,904,2025-02-11,Midwest
+1209,6983,Depression,Provider_C,964,2025-02-07,Northeast
+1319,6984,Diabetes,Provider_C,2997,2025-02-07,Midwest
+1014,6985,Diabetes,Provider_B,1239,2025-03-07,West
+1367,6986,COPD,Provider_E,3351,2025-01-28,West
+1337,6987,COPD,Provider_D,5594,2025-01-10,Midwest
+1115,6988,Heart Disease,Provider_E,5690,2025-03-10,Northeast
+1271,6989,COPD,Provider_E,2185,2025-03-26,Northeast
+1269,6990,Heart Disease,Provider_C,6642,2025-01-25,West
+1125,6991,Hypertension,Provider_C,1371,2025-02-28,South
+1162,6992,COPD,Provider_A,4233,2025-02-26,South
+1186,6993,Diabetes,Provider_E,571,2025-02-16,Midwest
+1335,6994,Asthma,Provider_B,971,2025-02-23,Northeast
+1065,6995,Depression,Provider_B,1944,2025-03-28,Northeast
+1300,6996,Cancer,Provider_E,11182,2025-02-06,West
+1210,6997,Asthma,Provider_B,1026,2025-03-22,Northeast
+1396,6998,Diabetes,Provider_B,2112,2025-01-02,Northeast
+1392,6999,Heart Disease,Provider_D,7353,2025-01-17,Midwest
